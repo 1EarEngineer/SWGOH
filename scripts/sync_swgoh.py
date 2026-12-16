@@ -2,6 +2,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -18,17 +19,45 @@ ACTIVE_STORE_FILE = DATA_DIR / "active_store.json"
 
 GAMEDATA_BASE = "https://raw.githubusercontent.com/swgoh-utils/gamedata/main"
 
+# Store pricing & status from current store feed (override anytime via data/active_store.json)
+DEFAULT_STORE_CATALOG = [
+    {"all": ["lord", "sith"], "any": ["ii", "2"], "none": ["iii", "3"], "priceUsd": 24.99, "status": "ACTIVE", "tag": "50% OFF"},
+    {"all": ["kenobi"], "any": ["iii", "3"], "none": ["ii", "2"], "priceUsd": 34.99, "status": "ACTIVE", "tag": None},
+    {"all": ["ki", "adi", "mundi"], "any": ["ii", "2"], "none": ["iii", "3"], "priceUsd": 19.99, "status": "UPCOMING", "tag": None},
+    {"all": ["bad", "batch", "cavalry"], "any": [], "none": [], "priceUsd": 14.99, "status": "UPCOMING", "tag": None},
+    {"all": ["pirate", "king"], "any": [], "none": [], "priceUsd": 49.99, "status": "UPCOMING", "tag": None},
+    {"all": ["jabba", "wrath"], "any": [], "none": [], "priceUsd": 29.99, "status": "UPCOMING", "tag": None},
+    {"all": ["c", "3po"], "any": [], "none": [], "priceUsd": 14.99, "status": "PERMANENT", "tag": None},
+    {"all": ["chewbacca"], "any": [], "none": ["pirate", "jabba"], "priceUsd": 24.99, "status": "PERMANENT", "tag": None},
+    {"all": ["din", "djarin"], "any": [], "none": [], "priceUsd": 19.99, "status": "PERMANENT", "tag": None},
+    {"all": ["finalizer"], "any": [], "none": [], "priceUsd": 19.99, "status": "PERMANENT", "tag": None},
+    {"all": ["general", "skywalker"], "any": [], "none": [], "priceUsd": 49.99, "status": "PERMANENT", "tag": None},
+    {"all": ["geonosian"], "any": [], "none": [], "priceUsd": 14.99, "status": "PERMANENT", "tag": None},
+    {"all": ["padme", "amidala"], "any": [], "none": [], "priceUsd": 24.99, "status": "PERMANENT", "tag": None},
+    {"all": ["raddus"], "any": [], "none": [], "priceUsd": 19.99, "status": "PERMANENT", "tag": None},
+    {"all": ["resistance"], "any": [], "none": ["rey", "jedi", "training"], "priceUsd": 9.99, "status": "PERMANENT", "tag": None},
+    {"all": ["rey", "jedi", "training"], "any": [], "none": [], "priceUsd": 9.99, "status": "PERMANENT", "tag": None},
+    {"all": ["shadows", "empire"], "any": [], "none": [], "priceUsd": 9.99, "status": "PERMANENT", "tag": None},
+    {"all": ["starkiller"], "any": [], "none": [], "priceUsd": 49.99, "status": "PERMANENT", "tag": None},
+    {"all": ["supreme", "leader"], "any": [], "none": [], "priceUsd": 9.99, "status": "PERMANENT", "tag": None},
+]
+
 
 def clean_loc(text: str) -> str:
     s = re.sub(r"\[/?(?:c|[0-9a-fA-F]{6}|-|b|i)\]", "", text or "")
     return " ".join(s.replace("\\n", " ").split()).strip()
 
 
+def tokenize(text: str) -> set[str]:
+    ascii_text = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii").lower()
+    ascii_text = ascii_text.replace("c-3po", "c 3po").replace("c3po", "c 3po")
+    return set(re.findall(r"[a-z0-9]+", ascii_text))
+
+
 def fetch_gamedata_json(session: cffi_requests.Session, filename: str):
     try:
         resp = session.get(f"{GAMEDATA_BASE}/{filename}", timeout=30)
         if resp.status_code != 200:
-            print(f"[gamedata] HTTP {resp.status_code} for {filename}")
             return None
         raw = brotli.decompress(resp.content) if filename.endswith(".br") else resp.content
         return json.loads(raw.decode("utf-8"))
@@ -149,27 +178,35 @@ def extract_units_from_bundle(obj, units_by_id: dict[str, dict], upgrade_defs: d
 
 
 def resolve_bundle_text(entry: dict, loc: dict[str, str]) -> tuple[str, str]:
-    title = ""
-    desc = ""
+    title, desc = "", ""
     for tab in entry.get("tabs", []) or []:
-        if not isinstance(tab, dict):
-            continue
-        if not title and tab.get("title"):
-            title = loc.get(tab["title"], "")
-        if not desc and tab.get("description"):
-            desc = loc.get(tab["description"], "")
-
+        if isinstance(tab, dict):
+            if not title and tab.get("title"):
+                title = loc.get(tab["title"], "")
+            if not desc and tab.get("description"):
+                desc = loc.get(tab["description"], "")
     for k in ("titleKey", "nameKey", "primaryTextKey"):
         if not title and isinstance(entry.get(k), str):
             title = loc.get(entry[k], "")
-
     if not desc and isinstance(entry.get("info"), str):
         desc = loc.get(entry["info"], "")
-
     bid = str(entry.get("id") or "bundle")
-    if not title:
-        title = bid.replace("_", " ").title()
-    return title, desc[:180]
+    return (title or bid.replace("_", " ").title()), desc[:180]
+
+
+def match_store_meta(bid: str, title: str, overrides: dict[str, dict]) -> dict | None:
+    if bid.lower() in overrides:
+        return overrides[bid.lower()]
+    tokens = tokenize(f"{bid} {title}")
+    for rule in DEFAULT_STORE_CATALOG:
+        if not all(w in tokens for w in rule["all"]):
+            continue
+        if rule["any"] and not any(w in tokens for w in rule["any"]):
+            continue
+        if any(w in tokens for w in rule["none"]):
+            continue
+        return rule
+    return None
 
 
 def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str], units_by_id: dict[str, dict]) -> None:
@@ -180,29 +217,22 @@ def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str]
     gb_payload = fetch_gamedata_json(session, "galacticBundle.json")
     gb_items = (gb_payload.get("data", gb_payload) if isinstance(gb_payload, dict) else gb_payload) or []
 
-    active_overrides: dict[str, dict] = {}
-    only_active = False
+    overrides: dict[str, dict] = {}
     if ACTIVE_STORE_FILE.exists():
         try:
             cfg = json.loads(ACTIVE_STORE_FILE.read_text(encoding="utf-8"))
-            only_active = bool(cfg.get("onlyActive", False))
             for item in cfg.get("packs", []):
                 if item.get("id"):
-                    active_overrides[item["id"].lower()] = item
+                    overrides[item["id"].lower()] = item
         except Exception as exc:
             print(f"[packs] Warning reading active_store.json: {exc}")
 
     packs = []
-    # Reverse chronological order so newest Lightspeed Bundles appear first
     for entry in reversed(gb_items):
         if not isinstance(entry, dict):
             continue
         bid = str(entry.get("id") or "").strip()
         if not bid:
-            continue
-
-        override = active_overrides.get(bid.lower())
-        if only_active and not override:
             continue
 
         found_units: dict[str, dict] = {}
@@ -213,30 +243,26 @@ def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str]
         title, desc = resolve_bundle_text(entry, loc)
         unit_list = list(found_units.values())
         max_relic = max((u["targetRelic"] or 0 for u in unit_list), default=0)
-        summary = desc or (
-            f"{len(unit_list)} unit{'s' if len(unit_list) != 1 else ''}"
-            + (f" up to Relic {max_relic}" if max_relic > 0 else "")
-        )
+        summary = desc or (f"{len(unit_list)} unit{'s' if len(unit_list) != 1 else ''}" + (f" up to Relic {max_relic}" if max_relic > 0 else ""))
+        store_meta = match_store_meta(bid, title, overrides)
 
-        slug_hint = bid.lower().replace("_", "-")
         packs.append(
             {
                 "id": bid.lower(),
-                "name": (override or {}).get("name") or title,
-                "priceUsd": (override or {}).get("priceUsd"),
-                "isActiveStore": bool(override),
+                "name": (store_meta or {}).get("name") or title,
+                "priceUsd": (store_meta or {}).get("priceUsd"),
+                "status": (store_meta or {}).get("status", "CATALOG"),
+                "discountTag": (store_meta or {}).get("tag"),
                 "summary": summary,
-                "url": (override or {}).get("url") or f"https://swgoh.gg/packs/{slug_hint}/",
+                "url": (store_meta or {}).get("url") or f"https://swgoh.gg/packs/{bid.lower().replace('_', '-')}/",
                 "units": unit_list,
             }
         )
 
     if packs:
-        PACKS_FILE.write_text(
-            json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "packs": packs}, indent=2),
-            encoding="utf-8",
-        )
-        print(f"[packs] Saved {len(packs)} bundles from swgoh-utils/gamedata to {PACKS_FILE}.")
+        PACKS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "packs": packs}, indent=2), encoding="utf-8")
+        priced = sum(1 for p in packs if p["priceUsd"])
+        print(f"[packs] Saved {len(packs)} bundles ({priced} with store USD prices) to {PACKS_FILE}.")
 
 
 def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
@@ -269,7 +295,6 @@ def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
             p = comlink.get_player(player_id=player_id)
         except Exception:
             continue
-
         ally_code = str(p.get("allyCode") or "").strip()
         if not ally_code:
             continue
@@ -301,19 +326,12 @@ def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
             )
 
         rosters[ally_code] = {
-            "data": {
-                "ally_code": ally_code,
-                "name": p.get("name", f"Player {ally_code}"),
-                "galactic_power": gp,
-            },
+            "data": {"ally_code": ally_code, "name": p.get("name", f"Player {ally_code}"), "galactic_power": gp},
             "units": compact_units,
         }
 
     if rosters:
-        GUILD_ROSTERS_FILE.write_text(
-            json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "rosters": rosters}),
-            encoding="utf-8",
-        )
+        GUILD_ROSTERS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "rosters": rosters}), encoding="utf-8")
         print(f"[guild] Saved {len(rosters)} guild rosters to {GUILD_ROSTERS_FILE}.")
 
 
