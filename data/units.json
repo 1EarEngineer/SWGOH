@@ -1,0 +1,2534 @@
+[
+  {
+    "base_id": "TRIPLEZERO",
+    "name": "0-0-0",
+    "url": "//swgoh.gg/units/0-0-0/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "4LOM",
+    "name": "4-LOM",
+    "url": "//swgoh.gg/units/4-lom/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "50RT",
+    "name": "50R-T",
+    "url": "//swgoh.gg/units/50r-t/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ARCTROOPER501ST",
+    "name": "ARC Trooper",
+    "url": "//swgoh.gg/units/arc-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "AAYLASECURA",
+    "name": "Aayla Secura",
+    "url": "//swgoh.gg/units/aayla-secura/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ADELPHIRANGER",
+    "name": "Adelphi Ranger",
+    "url": "//swgoh.gg/units/adelphi-ranger/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ADMIRALACKBAR",
+    "name": "Admiral Ackbar",
+    "url": "//swgoh.gg/units/admiral-ackbar/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ADMIRALPIETT",
+    "name": "Admiral Piett",
+    "url": "//swgoh.gg/units/admiral-piett/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ADMIRALRADDUS",
+    "name": "Admiral Raddus",
+    "url": "//swgoh.gg/units/admiral-raddus/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TRENCH",
+    "name": "Admiral Trench",
+    "url": "//swgoh.gg/units/admiral-trench/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GLAHSOKATANO",
+    "name": "Ahsoka Tano",
+    "url": "//swgoh.gg/units/ahsoka-tano/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FULCRUMAHSOKA",
+    "name": "Ahsoka Tano (Fulcrum)",
+    "url": "//swgoh.gg/units/ahsoka-tano-fulcrum/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "AHSOKATANO",
+    "name": "Ahsoka Tano (Snips)",
+    "url": "//swgoh.gg/units/ahsoka-tano-snips/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "AMILYNHOLDO",
+    "name": "Amilyn Holdo",
+    "url": "//swgoh.gg/units/amilyn-holdo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ASAJVENTRESS",
+    "name": "Asajj Ventress",
+    "url": "//swgoh.gg/units/asajj-ventress/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ASAJJDARKDISCIPLE",
+    "name": "Asajj Ventress (Dark Disciple)",
+    "url": "//swgoh.gg/units/asajj-ventress-dark-disciple/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "AURRA_SING",
+    "name": "Aurra Sing",
+    "url": "//swgoh.gg/units/aurra-sing/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "B1BATTLEDROIDV2",
+    "name": "B1 Battle Droid",
+    "url": "//swgoh.gg/units/b1-battle-droid/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "B2SUPERBATTLEDROID",
+    "name": "B2 Super Battle Droid",
+    "url": "//swgoh.gg/units/b2-super-battle-droid/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BB8",
+    "name": "BB-8",
+    "url": "//swgoh.gg/units/bb-8/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BT1",
+    "name": "BT-1",
+    "url": "//swgoh.gg/units/bt-1/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BAILORGANA",
+    "name": "Bail Organa",
+    "url": "//swgoh.gg/units/bail-organa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BARRISSOFFEE",
+    "name": "Barriss Offee",
+    "url": "//swgoh.gg/units/barriss-offee/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BASTILASHAN",
+    "name": "Bastila Shan",
+    "url": "//swgoh.gg/units/bastila-shan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BASTILASHANDARK",
+    "name": "Bastila Shan (Fallen)",
+    "url": "//swgoh.gg/units/bastila-shan-fallen/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BATCHERS3",
+    "name": "Batcher",
+    "url": "//swgoh.gg/units/batcher/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BAYLANSKOLL",
+    "name": "Baylan Skoll",
+    "url": "//swgoh.gg/units/baylan-skoll/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BAZEMALBUS",
+    "name": "Baze Malbus",
+    "url": "//swgoh.gg/units/baze-malbus/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BENSOLO",
+    "name": "Ben Solo",
+    "url": "//swgoh.gg/units/ben-solo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BIBFORTUNA",
+    "name": "Bib Fortuna",
+    "url": "//swgoh.gg/units/bib-fortuna/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BIGGSDARKLIGHTER",
+    "name": "Biggs Darklighter",
+    "url": "//swgoh.gg/units/biggs-darklighter/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BISTAN",
+    "name": "Bistan",
+    "url": "//swgoh.gg/units/bistan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MANDALORBOKATAN",
+    "name": "Bo-Katan (Mand'alor)",
+    "url": "//swgoh.gg/units/bo-katan-mandalor/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOKATAN",
+    "name": "Bo-Katan Kryze",
+    "url": "//swgoh.gg/units/bo-katan-kryze/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOBAFETT",
+    "name": "Boba Fett",
+    "url": "//swgoh.gg/units/boba-fett/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOBAFETTSCION",
+    "name": "Boba Fett, Scion of Jango",
+    "url": "//swgoh.gg/units/boba-fett-scion-of-jango/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BODHIROOK",
+    "name": "Bodhi Rook",
+    "url": "//swgoh.gg/units/bodhi-rook/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOSSNASS",
+    "name": "Boss Nass",
+    "url": "//swgoh.gg/units/boss-nass/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOSSK",
+    "name": "Bossk",
+    "url": "//swgoh.gg/units/bossk/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOUSHH",
+    "name": "Boushh (Leia Organa)",
+    "url": "//swgoh.gg/units/boushh-leia-organa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BRUTUS",
+    "name": "Brutus",
+    "url": "//swgoh.gg/units/brutus/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "C3POLEGENDARY",
+    "name": "C-3PO",
+    "url": "//swgoh.gg/units/c-3po/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "APPO",
+    "name": "CC-1119 \"Appo\"",
+    "url": "//swgoh.gg/units/cc-1119-appo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CC2224",
+    "name": "CC-2224 \"Cody\"",
+    "url": "//swgoh.gg/units/cc-2224-cody/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CT210408",
+    "name": "CT-21-0408 \"Echo\"",
+    "url": "//swgoh.gg/units/ct-21-0408-echo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CT5555",
+    "name": "CT-5555 \"Fives\"",
+    "url": "//swgoh.gg/units/ct-5555-fives/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CT7567",
+    "name": "CT-7567 \"Rex\"",
+    "url": "//swgoh.gg/units/ct-7567-rex/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "OPERATIVE",
+    "name": "CX-2",
+    "url": "//swgoh.gg/units/cx-2/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CADBANE",
+    "name": "Cad Bane",
+    "url": "//swgoh.gg/units/cad-bane/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CALKESTIS",
+    "name": "Cal Kestis",
+    "url": "//swgoh.gg/units/cal-kestis/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CANDEROUSORDO",
+    "name": "Canderous Ordo",
+    "url": "//swgoh.gg/units/canderous-ordo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CARSONTEVA",
+    "name": "Captain Carson Teva",
+    "url": "//swgoh.gg/units/captain-carson-teva/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CAPTAINDROGAN",
+    "name": "Captain Drogan",
+    "url": "//swgoh.gg/units/captain-drogan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CAPTAINENOCH",
+    "name": "Captain Enoch",
+    "url": "//swgoh.gg/units/captain-enoch/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HOTHHAN",
+    "name": "Captain Han Solo",
+    "url": "//swgoh.gg/units/captain-han-solo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ITHANO",
+    "name": "Captain Ithano",
+    "url": "//swgoh.gg/units/captain-ithano/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PHASMA",
+    "name": "Captain Phasma",
+    "url": "//swgoh.gg/units/captain-phasma/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CAPTAINREX",
+    "name": "Captain Rex",
+    "url": "//swgoh.gg/units/captain-rex/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CAPTAINSILVO",
+    "name": "Captain Silvo",
+    "url": "//swgoh.gg/units/captain-silvo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CAPTAINTARPALS",
+    "name": "Captain Tarpals",
+    "url": "//swgoh.gg/units/captain-tarpals/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CARADUNE",
+    "name": "Cara Dune",
+    "url": "//swgoh.gg/units/cara-dune/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CARTHONASI",
+    "name": "Carth Onasi",
+    "url": "//swgoh.gg/units/carth-onasi/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CASSIANANDOR",
+    "name": "Cassian Andor",
+    "url": "//swgoh.gg/units/cassian-andor/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CASSIANUNDERCOVER",
+    "name": "Cassian Andor (Undercover)",
+    "url": "//swgoh.gg/units/cassian-andor-undercover/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CEREJUNDA",
+    "name": "Cere Junda",
+    "url": "//swgoh.gg/units/cere-junda/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CHEWBACCALEGENDARY",
+    "name": "Chewbacca",
+    "url": "//swgoh.gg/units/chewbacca/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CHIEFCHIRPA",
+    "name": "Chief Chirpa",
+    "url": "//swgoh.gg/units/chief-chirpa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CHIEFNEBIT",
+    "name": "Chief Nebit",
+    "url": "//swgoh.gg/units/chief-nebit/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CHIRRUTIMWE",
+    "name": "Chirrut \u00cemwe",
+    "url": "//swgoh.gg/units/chirrut-imwe/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CHOPPERS3",
+    "name": "Chopper",
+    "url": "//swgoh.gg/units/chopper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CINTA",
+    "name": "Cinta Kaz",
+    "url": "//swgoh.gg/units/cinta-kaz/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CLONESERGEANTPHASEI",
+    "name": "Clone Sergeant - Phase I",
+    "url": "//swgoh.gg/units/clone-sergeant-phase-i/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CLONEWARSCHEWBACCA",
+    "name": "Clone Wars Chewbacca",
+    "url": "//swgoh.gg/units/clone-wars-chewbacca/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "COBBVANTH",
+    "name": "Cobb Vanth",
+    "url": "//swgoh.gg/units/cobb-vanth/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "COLONELSTARCK",
+    "name": "Colonel Starck",
+    "url": "//swgoh.gg/units/colonel-starck/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BISHOP",
+    "name": "Colonel Ward",
+    "url": "//swgoh.gg/units/colonel-ward/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "COMMANDERAHSOKA",
+    "name": "Commander Ahsoka Tano",
+    "url": "//swgoh.gg/units/commander-ahsoka-tano/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "COMMANDERLUKESKYWALKER",
+    "name": "Commander Luke Skywalker",
+    "url": "//swgoh.gg/units/commander-luke-skywalker/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CORUSCANTUNDERWORLDPOLICE",
+    "name": "Coruscant Underworld Police",
+    "url": "//swgoh.gg/units/coruscant-underworld-police/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "COUNTDOOKU",
+    "name": "Count Dooku",
+    "url": "//swgoh.gg/units/count-dooku/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "CROSSHAIRS3",
+    "name": "Crosshair (Scarred)",
+    "url": "//swgoh.gg/units/crosshair-scarred/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARKTROOPER",
+    "name": "Dark Trooper",
+    "url": "//swgoh.gg/units/dark-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MOFFGIDEONS3",
+    "name": "Dark Trooper Moff Gideon",
+    "url": "//swgoh.gg/units/dark-trooper-moff-gideon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHBANE",
+    "name": "Darth Bane",
+    "url": "//swgoh.gg/units/darth-bane/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHJARJAR",
+    "name": "Darth Jar Jar",
+    "url": "//swgoh.gg/units/darth-jar-jar/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHMALAK",
+    "name": "Darth Malak",
+    "url": "//swgoh.gg/units/darth-malak/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHMALGUS",
+    "name": "Darth Malgus",
+    "url": "//swgoh.gg/units/darth-malgus/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAUL",
+    "name": "Darth Maul",
+    "url": "//swgoh.gg/units/darth-maul/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHNIHILUS",
+    "name": "Darth Nihilus",
+    "url": "//swgoh.gg/units/darth-nihilus/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHREVAN",
+    "name": "Darth Revan",
+    "url": "//swgoh.gg/units/darth-revan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHSIDIOUS",
+    "name": "Darth Sidious",
+    "url": "//swgoh.gg/units/darth-sidious/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHSION",
+    "name": "Darth Sion",
+    "url": "//swgoh.gg/units/darth-sion/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHTALON",
+    "name": "Darth Talon",
+    "url": "//swgoh.gg/units/darth-talon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARTHTRAYA",
+    "name": "Darth Traya",
+    "url": "//swgoh.gg/units/darth-traya/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VADER",
+    "name": "Darth Vader",
+    "url": "//swgoh.gg/units/darth-vader/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VADERDUELSEND",
+    "name": "Darth Vader (Duel's End)",
+    "url": "//swgoh.gg/units/darth-vader-duels-end/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DASHRENDAR",
+    "name": "Dash Rendar",
+    "url": "//swgoh.gg/units/dash-rendar/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DATHCHA",
+    "name": "Dathcha",
+    "url": "//swgoh.gg/units/dathcha/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DEATHTROOPER",
+    "name": "Death Trooper",
+    "url": "//swgoh.gg/units/death-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DEATHTROOPERPERIDEA",
+    "name": "Death Trooper (Peridea)",
+    "url": "//swgoh.gg/units/death-trooper-peridea/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DEDRAMEERO",
+    "name": "Dedra Meero",
+    "url": "//swgoh.gg/units/dedra-meero/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DENGAR",
+    "name": "Dengar",
+    "url": "//swgoh.gg/units/dengar/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DEPABILLABA",
+    "name": "Depa Billaba",
+    "url": "//swgoh.gg/units/depa-billaba/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DIRECTORKRENNIC",
+    "name": "Director Krennic",
+    "url": "//swgoh.gg/units/director-krennic/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DISGUISEDCLONETROOPER",
+    "name": "Disguised Clone Trooper",
+    "url": "//swgoh.gg/units/disguised-clone-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DOCTORAPHRA",
+    "name": "Doctor Aphra",
+    "url": "//swgoh.gg/units/doctor-aphra/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DROIDEKA",
+    "name": "Droideka",
+    "url": "//swgoh.gg/units/droideka/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BADBATCHECHO",
+    "name": "Echo",
+    "url": "//swgoh.gg/units/echo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EDRIOTWOTUBES",
+    "name": "Edrio Two Tubes",
+    "url": "//swgoh.gg/units/edrio-two-tubes/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EETHKOTH",
+    "name": "Eeth Koth",
+    "url": "//swgoh.gg/units/eeth-koth/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EIGHTHBROTHER",
+    "name": "Eighth Brother",
+    "url": "//swgoh.gg/units/eighth-brother/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EMBO",
+    "name": "Embo",
+    "url": "//swgoh.gg/units/embo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EMBOANDKEIBU",
+    "name": "Embo & Keibu",
+    "url": "//swgoh.gg/units/embo-keibu/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EMPERORPALPATINE",
+    "name": "Emperor Palpatine",
+    "url": "//swgoh.gg/units/emperor-palpatine/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ENFYSNEST",
+    "name": "Enfys Nest",
+    "url": "//swgoh.gg/units/enfys-nest/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EWOKELDER",
+    "name": "Ewok Elder",
+    "url": "//swgoh.gg/units/ewok-elder/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EWOKSCOUT",
+    "name": "Ewok Scout",
+    "url": "//swgoh.gg/units/ewok-scout/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EZRABRIDGERS3",
+    "name": "Ezra Bridger",
+    "url": "//swgoh.gg/units/ezra-bridger/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EZRAEXILE",
+    "name": "Ezra Bridger (Exile)",
+    "url": "//swgoh.gg/units/ezra-bridger-exile/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FENNECSHAND",
+    "name": "Fennec Shand",
+    "url": "//swgoh.gg/units/fennec-shand/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FIFTHBROTHER",
+    "name": "Fifth Brother",
+    "url": "//swgoh.gg/units/fifth-brother/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FINN",
+    "name": "Finn",
+    "url": "//swgoh.gg/units/finn/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FIRSTORDEREXECUTIONER",
+    "name": "First Order Executioner",
+    "url": "//swgoh.gg/units/first-order-executioner/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FIRSTORDEROFFICERMALE",
+    "name": "First Order Officer",
+    "url": "//swgoh.gg/units/first-order-officer/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FIRSTORDERSPECIALFORCESPILOT",
+    "name": "First Order SF TIE Pilot",
+    "url": "//swgoh.gg/units/first-order-sf-tie-pilot/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FIRSTORDERTROOPER",
+    "name": "First Order Stormtrooper",
+    "url": "//swgoh.gg/units/first-order-stormtrooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FIRSTORDERTIEPILOT",
+    "name": "First Order TIE Pilot",
+    "url": "//swgoh.gg/units/first-order-tie-pilot/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GAMORREANGUARD",
+    "name": "Gamorrean Guard",
+    "url": "//swgoh.gg/units/gamorrean-guard/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GARSAXON",
+    "name": "Gar Saxon",
+    "url": "//swgoh.gg/units/gar-saxon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ZEBS3",
+    "name": "Garazeb \"Zeb\" Orrelios",
+    "url": "//swgoh.gg/units/garazeb-zeb-orrelios/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GENERALDRAVEN",
+    "name": "General Draven",
+    "url": "//swgoh.gg/units/general-draven/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GRIEVOUS",
+    "name": "General Grievous",
+    "url": "//swgoh.gg/units/general-grievous/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GENERALHUX",
+    "name": "General Hux",
+    "url": "//swgoh.gg/units/general-hux/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GENERALKENOBI",
+    "name": "General Kenobi",
+    "url": "//swgoh.gg/units/general-kenobi/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GENERALMERRICK",
+    "name": "General Merrick",
+    "url": "//swgoh.gg/units/general-merrick/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GENERALSKYWALKER",
+    "name": "General Skywalker",
+    "url": "//swgoh.gg/units/general-skywalker/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GENERALSYNDULLA",
+    "name": "General Syndulla",
+    "url": "//swgoh.gg/units/general-syndulla/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VEERS",
+    "name": "General Veers",
+    "url": "//swgoh.gg/units/general-veers/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GEONOSIANBROODALPHA",
+    "name": "Geonosian Brood Alpha",
+    "url": "//swgoh.gg/units/geonosian-brood-alpha/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GEONOSIANSOLDIER",
+    "name": "Geonosian Soldier",
+    "url": "//swgoh.gg/units/geonosian-soldier/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GEONOSIANSPY",
+    "name": "Geonosian Spy",
+    "url": "//swgoh.gg/units/geonosian-spy/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GRANDADMIRALTHRAWN",
+    "name": "Grand Admiral Thrawn",
+    "url": "//swgoh.gg/units/grand-admiral-thrawn/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GRANDINQUISITOR",
+    "name": "Grand Inquisitor",
+    "url": "//swgoh.gg/units/grand-inquisitor/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GRANDMASTERYODA",
+    "name": "Grand Master Yoda",
+    "url": "//swgoh.gg/units/grand-master-yoda/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GRANDMOFFTARKIN",
+    "name": "Grand Moff Tarkin",
+    "url": "//swgoh.gg/units/grand-moff-tarkin/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GREATMOTHERS",
+    "name": "Great Mothers",
+    "url": "//swgoh.gg/units/great-mothers/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GREEDO",
+    "name": "Greedo",
+    "url": "//swgoh.gg/units/greedo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GREEFKARGA",
+    "name": "Greef Karga",
+    "url": "//swgoh.gg/units/greef-karga/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GOPHERANTS",
+    "name": "Grogu & Anzellans",
+    "url": "//swgoh.gg/units/grogu-anzellans/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BOOMADIER",
+    "name": "Gungan Boomadier",
+    "url": "//swgoh.gg/units/gungan-boomadier/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GUNGANPHALANX",
+    "name": "Gungan Phalanx",
+    "url": "//swgoh.gg/units/gungan-phalanx/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HK47",
+    "name": "HK-47",
+    "url": "//swgoh.gg/units/hk-47/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HANSOLO",
+    "name": "Han Solo",
+    "url": "//swgoh.gg/units/han-solo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HERASYNDULLAS3",
+    "name": "Hera Syndulla",
+    "url": "//swgoh.gg/units/hera-syndulla/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HERMITYODA",
+    "name": "Hermit Yoda",
+    "url": "//swgoh.gg/units/hermit-yoda/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HONDO",
+    "name": "Hondo Ohnaka",
+    "url": "//swgoh.gg/units/hondo-ohnaka/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HOTHREBELSCOUT",
+    "name": "Hoth Rebel Scout",
+    "url": "//swgoh.gg/units/hoth-rebel-scout/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HOTHREBELSOLDIER",
+    "name": "Hoth Rebel Soldier",
+    "url": "//swgoh.gg/units/hoth-rebel-soldier/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BADBATCHHUNTER",
+    "name": "Hunter",
+    "url": "//swgoh.gg/units/hunter/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HUNTERS3",
+    "name": "Hunter (Mercenary)",
+    "url": "//swgoh.gg/units/hunter-mercenary/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HUYANG",
+    "name": "Huyang",
+    "url": "//swgoh.gg/units/huyang/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAGNAGUARD",
+    "name": "IG-100 MagnaGuard",
+    "url": "//swgoh.gg/units/ig-100-magnaguard/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IG11",
+    "name": "IG-11",
+    "url": "//swgoh.gg/units/ig-11/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IG12",
+    "name": "IG-12 & Grogu",
+    "url": "//swgoh.gg/units/ig-12-grogu/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IG86SENTINELDROID",
+    "name": "IG-86 Sentinel Droid",
+    "url": "//swgoh.gg/units/ig-86-sentinel-droid/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IG88",
+    "name": "IG-88",
+    "url": "//swgoh.gg/units/ig-88/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IG90",
+    "name": "IG-90",
+    "url": "//swgoh.gg/units/ig-90/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IDENVERSIOEMPIRE",
+    "name": "Iden Versio",
+    "url": "//swgoh.gg/units/iden-versio/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IMAGUNDI",
+    "name": "Ima-Gun Di",
+    "url": "//swgoh.gg/units/ima-gun-di/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IMPERIALPROBEDROID",
+    "name": "Imperial Probe Droid",
+    "url": "//swgoh.gg/units/imperial-probe-droid/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "IMPERIALSUPERCOMMANDO",
+    "name": "Imperial Super Commando",
+    "url": "//swgoh.gg/units/imperial-super-commando/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "INQUISITORBARRISS",
+    "name": "Inquisitor Barriss",
+    "url": "//swgoh.gg/units/inquisitor-barriss/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JABBATHEHUTT",
+    "name": "Jabba the Hutt",
+    "url": "//swgoh.gg/units/jabba-the-hutt/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JANGOFETT",
+    "name": "Jango Fett",
+    "url": "//swgoh.gg/units/jango-fett/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JARJARBINKS",
+    "name": "Jar Jar Binks",
+    "url": "//swgoh.gg/units/jar-jar-binks/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JAWA",
+    "name": "Jawa",
+    "url": "//swgoh.gg/units/jawa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JAWAENGINEER",
+    "name": "Jawa Engineer",
+    "url": "//swgoh.gg/units/jawa-engineer/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JAWASCAVENGER",
+    "name": "Jawa Scavenger",
+    "url": "//swgoh.gg/units/jawa-scavenger/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JAXXON",
+    "name": "Jaxxon",
+    "url": "//swgoh.gg/units/jaxxon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIKNIGHTCONSULAR",
+    "name": "Jedi Consular",
+    "url": "//swgoh.gg/units/jedi-consular/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ANAKINKNIGHT",
+    "name": "Jedi Knight Anakin",
+    "url": "//swgoh.gg/units/jedi-knight-anakin/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIKNIGHTCAL",
+    "name": "Jedi Knight Cal Kestis",
+    "url": "//swgoh.gg/units/jedi-knight-cal-kestis/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIKNIGHTGUARDIAN",
+    "name": "Jedi Knight Guardian",
+    "url": "//swgoh.gg/units/jedi-knight-guardian/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIKNIGHTLUKE",
+    "name": "Jedi Knight Luke Skywalker",
+    "url": "//swgoh.gg/units/jedi-knight-luke-skywalker/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIKNIGHTREVAN",
+    "name": "Jedi Knight Revan",
+    "url": "//swgoh.gg/units/jedi-knight-revan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIMASTERKENOBI",
+    "name": "Jedi Master Kenobi",
+    "url": "//swgoh.gg/units/jedi-master-kenobi/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GRANDMASTERLUKE",
+    "name": "Jedi Master Luke Skywalker",
+    "url": "//swgoh.gg/units/jedi-master-luke-skywalker/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDIMASTERMACEWINDU",
+    "name": "Jedi Master Mace Windu",
+    "url": "//swgoh.gg/units/jedi-master-mace-windu/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JOCASTANU",
+    "name": "Jocasta Nu",
+    "url": "//swgoh.gg/units/jocasta-nu/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JOLEEBINDO",
+    "name": "Jolee Bindo",
+    "url": "//swgoh.gg/units/jolee-bindo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JUHANI",
+    "name": "Juhani",
+    "url": "//swgoh.gg/units/juhani/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JYNERSO",
+    "name": "Jyn Erso",
+    "url": "//swgoh.gg/units/jyn-erso/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JYNERSOUNDERCOVER",
+    "name": "Jyn Erso (Undercover)",
+    "url": "//swgoh.gg/units/jyn-erso-undercover/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "K2SO",
+    "name": "K-2SO",
+    "url": "//swgoh.gg/units/k-2so/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KXSECURITYDROID",
+    "name": "KX Security Droid",
+    "url": "//swgoh.gg/units/kx-security-droid/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KANANJARRUSS3",
+    "name": "Kanan Jarrus",
+    "url": "//swgoh.gg/units/kanan-jarrus/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KELLERANBEQ",
+    "name": "Kelleran Beq",
+    "url": "//swgoh.gg/units/kelleran-beq/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KIADIMUNDI",
+    "name": "Ki-Adi-Mundi",
+    "url": "//swgoh.gg/units/ki-adi-mundi/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KITFISTO",
+    "name": "Kit Fisto",
+    "url": "//swgoh.gg/units/kit-fisto/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KIX",
+    "name": "Kix",
+    "url": "//swgoh.gg/units/kix/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KLEYA",
+    "name": "Kleya Marki",
+    "url": "//swgoh.gg/units/kleya-marki/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KRRSANTAN",
+    "name": "Krrsantan",
+    "url": "//swgoh.gg/units/krrsantan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KUIIL",
+    "name": "Kuiil",
+    "url": "//swgoh.gg/units/kuiil/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KYLEKATARN",
+    "name": "Kyle Katarn",
+    "url": "//swgoh.gg/units/kyle-katarn/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KYLOREN",
+    "name": "Kylo Ren",
+    "url": "//swgoh.gg/units/kylo-ren/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "KYLORENUNMASKED",
+    "name": "Kylo Ren (Unmasked)",
+    "url": "//swgoh.gg/units/kylo-ren-unmasked/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "L3_37",
+    "name": "L3-37",
+    "url": "//swgoh.gg/units/l3-37/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ADMINISTRATORLANDO",
+    "name": "Lando Calrissian",
+    "url": "//swgoh.gg/units/lando-calrissian/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LEIAJEDITRAINING",
+    "name": "Leia (Jedi Training)",
+    "url": "//swgoh.gg/units/leia-jedi-training/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GLLEIA",
+    "name": "Leia Organa",
+    "url": "//swgoh.gg/units/leia-organa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LOBOT",
+    "name": "Lobot",
+    "url": "//swgoh.gg/units/lobot/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LOGRAY",
+    "name": "Logray",
+    "url": "//swgoh.gg/units/logray/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LORDVADER",
+    "name": "Lord Vader",
+    "url": "//swgoh.gg/units/lord-vader/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LUKESKYWALKER",
+    "name": "Luke Skywalker (Farmboy)",
+    "url": "//swgoh.gg/units/luke-skywalker-farmboy/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LUMINARAUNDULI",
+    "name": "Luminara Unduli",
+    "url": "//swgoh.gg/units/luminara-unduli/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LUTHENRAEL",
+    "name": "Luthen Rael",
+    "url": "//swgoh.gg/units/luthen-rael/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MACEWINDU",
+    "name": "Mace Windu",
+    "url": "//swgoh.gg/units/mace-windu/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAGMATROOPER",
+    "name": "Magmatrooper",
+    "url": "//swgoh.gg/units/magmatrooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAJORPARTAGAZ",
+    "name": "Major Partagaz",
+    "url": "//swgoh.gg/units/major-partagaz/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MARAJADESKYWALKER",
+    "name": "Mara Jade Skywalker",
+    "url": "//swgoh.gg/units/mara-jade-skywalker/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MARAJADE",
+    "name": "Mara Jade, The Emperor's Hand",
+    "url": "//swgoh.gg/units/mara-jade-the-emperors-hand/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MARROK",
+    "name": "Marrok",
+    "url": "//swgoh.gg/units/marrok/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MASTERQUIGON",
+    "name": "Master Qui-Gon",
+    "url": "//swgoh.gg/units/master-qui-gon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAULS7",
+    "name": "Maul",
+    "url": "//swgoh.gg/units/maul/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAULHATEFUELED",
+    "name": "Maul (Hate-Fueled)",
+    "url": "//swgoh.gg/units/maul-hate-fueled/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MAZKANATA",
+    "name": "Maz Kanata",
+    "url": "//swgoh.gg/units/maz-kanata/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "B1MERCDROID",
+    "name": "Mercenary Guard Droid (B1)",
+    "url": "//swgoh.gg/units/mercenary-guard-droid-b1/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MERRIN",
+    "name": "Merrin",
+    "url": "//swgoh.gg/units/merrin/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MISSIONVAO",
+    "name": "Mission Vao",
+    "url": "//swgoh.gg/units/mission-vao/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HUMANTHUG",
+    "name": "Mob Enforcer",
+    "url": "//swgoh.gg/units/mob-enforcer/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MOFFGIDEONS1",
+    "name": "Moff Gideon",
+    "url": "//swgoh.gg/units/moff-gideon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MONMOTHMA",
+    "name": "Mon Mothma",
+    "url": "//swgoh.gg/units/mon-mothma/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MORGANELSBETH",
+    "name": "Morgan Elsbeth",
+    "url": "//swgoh.gg/units/morgan-elsbeth/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MOROFF",
+    "name": "Moroff",
+    "url": "//swgoh.gg/units/moroff/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "MOTHERTALZIN",
+    "name": "Mother Talzin",
+    "url": "//swgoh.gg/units/mother-talzin/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NIGHTTROOPER",
+    "name": "Night Trooper",
+    "url": "//swgoh.gg/units/night-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NIGHTSISTERACOLYTE",
+    "name": "Nightsister Acolyte",
+    "url": "//swgoh.gg/units/nightsister-acolyte/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NIGHTSISTERINITIATE",
+    "name": "Nightsister Initiate",
+    "url": "//swgoh.gg/units/nightsister-initiate/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NIGHTSISTERSPIRIT",
+    "name": "Nightsister Spirit",
+    "url": "//swgoh.gg/units/nightsister-spirit/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NIGHTSISTERZOMBIE",
+    "name": "Nightsister Zombie",
+    "url": "//swgoh.gg/units/nightsister-zombie/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NINTHSISTER",
+    "name": "Ninth Sister",
+    "url": "//swgoh.gg/units/ninth-sister/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "NUTEGUNRAY",
+    "name": "Nute Gunray",
+    "url": "//swgoh.gg/units/nute-gunray/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "OLDBENKENOBI",
+    "name": "Obi-Wan Kenobi (Old Ben)",
+    "url": "//swgoh.gg/units/obi-wan-kenobi-old-ben/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DAKA",
+    "name": "Old Daka",
+    "url": "//swgoh.gg/units/old-daka/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BADBATCHOMEGA",
+    "name": "Omega",
+    "url": "//swgoh.gg/units/omega/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "OMEGAS3",
+    "name": "Omega (Fugitive)",
+    "url": "//swgoh.gg/units/omega-fugitive/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PADAWANOBIWAN",
+    "name": "Padawan Obi-Wan",
+    "url": "//swgoh.gg/units/padawan-obi-wan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PADAWANSABINE",
+    "name": "Padawan Sabine Wren",
+    "url": "//swgoh.gg/units/padawan-sabine-wren/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PADMEAMIDALA",
+    "name": "Padm\u00e9 Amidala",
+    "url": "//swgoh.gg/units/padme-amidala/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PAO",
+    "name": "Pao",
+    "url": "//swgoh.gg/units/pao/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PAPLOO",
+    "name": "Paploo",
+    "url": "//swgoh.gg/units/paploo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PAZVIZSLA",
+    "name": "Paz Vizsla",
+    "url": "//swgoh.gg/units/paz-vizsla/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GLHONDO",
+    "name": "Pirate King Hondo Ohnaka",
+    "url": "//swgoh.gg/units/pirate-king-hondo-ohnaka/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PLOKOON",
+    "name": "Plo Koon",
+    "url": "//swgoh.gg/units/plo-koon/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "POE",
+    "name": "Poe Dameron",
+    "url": "//swgoh.gg/units/poe-dameron/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "POGGLETHELESSER",
+    "name": "Poggle the Lesser",
+    "url": "//swgoh.gg/units/poggle-the-lesser/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PRINCESSKNEESAA",
+    "name": "Princess Kneesaa",
+    "url": "//swgoh.gg/units/princess-kneesaa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "PRINCESSLEIA",
+    "name": "Princess Leia",
+    "url": "//swgoh.gg/units/princess-leia/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "QIRA",
+    "name": "Qi'ra",
+    "url": "//swgoh.gg/units/qira/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "QUEENAMIDALA",
+    "name": "Queen Amidala",
+    "url": "//swgoh.gg/units/queen-amidala/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "QUIGONJINN",
+    "name": "Qui-Gon Jinn",
+    "url": "//swgoh.gg/units/qui-gon-jinn/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "QUIGGOLD",
+    "name": "Quiggold",
+    "url": "//swgoh.gg/units/quiggold/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "R2D2_LEGENDARY",
+    "name": "R2-D2",
+    "url": "//swgoh.gg/units/r2-d2/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "R5D4",
+    "name": "R5-D4",
+    "url": "//swgoh.gg/units/r5-d4/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SCORCH",
+    "name": "RC-1262 \"Scorch\"",
+    "url": "//swgoh.gg/units/rc-1262-scorch/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "RANGETROOPER",
+    "name": "Range Trooper",
+    "url": "//swgoh.gg/units/range-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "HOTHLEIA",
+    "name": "Rebel Officer Leia Organa",
+    "url": "//swgoh.gg/units/rebel-officer-leia-organa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EPIXFINN",
+    "name": "Resistance Hero Finn",
+    "url": "//swgoh.gg/units/resistance-hero-finn/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "EPIXPOE",
+    "name": "Resistance Hero Poe",
+    "url": "//swgoh.gg/units/resistance-hero-poe/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "RESISTANCEPILOT",
+    "name": "Resistance Pilot",
+    "url": "//swgoh.gg/units/resistance-pilot/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "RESISTANCETROOPER",
+    "name": "Resistance Trooper",
+    "url": "//swgoh.gg/units/resistance-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GLREY",
+    "name": "Rey",
+    "url": "//swgoh.gg/units/rey/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "DARKREY",
+    "name": "Rey (Dark Side Vision)",
+    "url": "//swgoh.gg/units/rey-dark-side-vision/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "REYJEDITRAINING",
+    "name": "Rey (Jedi Training)",
+    "url": "//swgoh.gg/units/rey-jedi-training/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "REY",
+    "name": "Rey (Scavenger)",
+    "url": "//swgoh.gg/units/rey-scavenger/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ROSETICO",
+    "name": "Rose Tico",
+    "url": "//swgoh.gg/units/rose-tico/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "RACCOON",
+    "name": "Rotta the Hutt",
+    "url": "//swgoh.gg/units/rotta-the-hutt/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ROYALGUARD",
+    "name": "Royal Guard",
+    "url": "//swgoh.gg/units/royal-guard/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SM33",
+    "name": "SM-33",
+    "url": "//swgoh.gg/units/sm-33/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STAP",
+    "name": "STAP",
+    "url": "//swgoh.gg/units/stap/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SABINEWRENS3",
+    "name": "Sabine Wren",
+    "url": "//swgoh.gg/units/sabine-wren/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SANASTARROS",
+    "name": "Sana Starros",
+    "url": "//swgoh.gg/units/sana-starros/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SATELESHAN",
+    "name": "Satele Shan",
+    "url": "//swgoh.gg/units/satele-shan/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SAVAGEOPRESS",
+    "name": "Savage Opress",
+    "url": "//swgoh.gg/units/savage-opress/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SAWGERRERA",
+    "name": "Saw Gerrera",
+    "url": "//swgoh.gg/units/saw-gerrera/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SCARIFREBEL",
+    "name": "Scarif Rebel Pathfinder",
+    "url": "//swgoh.gg/units/scarif-rebel-pathfinder/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SCOUTTROOPER_V3",
+    "name": "Scout Trooper",
+    "url": "//swgoh.gg/units/scout-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SECONDSISTER",
+    "name": "Second Sister",
+    "url": "//swgoh.gg/units/second-sister/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SERGEANTMELSHI",
+    "name": "Sergeant Melshi",
+    "url": "//swgoh.gg/units/sergeant-melshi/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SEVENTHSISTER",
+    "name": "Seventh Sister",
+    "url": "//swgoh.gg/units/seventh-sister/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SHAAKTI",
+    "name": "Shaak Ti",
+    "url": "//swgoh.gg/units/shaak-ti/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SHINHATI",
+    "name": "Shin Hati",
+    "url": "//swgoh.gg/units/shin-hati/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SHORETROOPER",
+    "name": "Shoretrooper",
+    "url": "//swgoh.gg/units/shoretrooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SITHASSASSIN",
+    "name": "Sith Assassin",
+    "url": "//swgoh.gg/units/sith-assassin/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SITHTROOPER",
+    "name": "Sith Empire Trooper",
+    "url": "//swgoh.gg/units/sith-empire-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SITHPALPATINE",
+    "name": "Sith Eternal Emperor",
+    "url": "//swgoh.gg/units/sith-eternal-emperor/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SITHMARAUDER",
+    "name": "Sith Marauder",
+    "url": "//swgoh.gg/units/sith-marauder/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "FOSITHTROOPER",
+    "name": "Sith Trooper",
+    "url": "//swgoh.gg/units/sith-trooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "UNDERCOVERLANDO",
+    "name": "Skiff Guard (Lando Calrissian)",
+    "url": "//swgoh.gg/units/skiff-guard-lando-calrissian/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SNOWTROOPER",
+    "name": "Snowtrooper",
+    "url": "//swgoh.gg/units/snowtrooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "REMNANTSNOWCOMMANDER",
+    "name": "Snowtrooper Commander",
+    "url": "//swgoh.gg/units/snowtrooper-commander/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STARKILLER",
+    "name": "Starkiller",
+    "url": "//swgoh.gg/units/starkiller/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "LUKESTARKILLER",
+    "name": "Starkiller (Luke Concept)",
+    "url": "//swgoh.gg/units/starkiller-luke-concept/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STORMTROOPER",
+    "name": "Stormtrooper",
+    "url": "//swgoh.gg/units/stormtrooper/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STORMTROOPERCONCEPT",
+    "name": "Stormtrooper (Concept)",
+    "url": "//swgoh.gg/units/stormtrooper-concept/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STORMTROOPERHAN",
+    "name": "Stormtrooper Han",
+    "url": "//swgoh.gg/units/stormtrooper-han/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STORMTROOPERLUKE",
+    "name": "Stormtrooper Luke",
+    "url": "//swgoh.gg/units/stormtrooper-luke/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SUNFAC",
+    "name": "Sun Fac",
+    "url": "//swgoh.gg/units/sun-fac/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SUPREMELEADERKYLOREN",
+    "name": "Supreme Leader Kylo Ren",
+    "url": "//swgoh.gg/units/supreme-leader-kylo-ren/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "T3_M4",
+    "name": "T3-M4",
+    "url": "//swgoh.gg/units/t3-m4/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TIEFIGHTERPILOT",
+    "name": "TIE Fighter Pilot",
+    "url": "//swgoh.gg/units/tie-fighter-pilot/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TALIA",
+    "name": "Talia",
+    "url": "//swgoh.gg/units/talia/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TARFFUL",
+    "name": "Tarfful",
+    "url": "//swgoh.gg/units/tarfful/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TARONMALICOS",
+    "name": "Taron Malicos",
+    "url": "//swgoh.gg/units/taron-malicos/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BADBATCHTECH",
+    "name": "Tech",
+    "url": "//swgoh.gg/units/tech/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TEEBO",
+    "name": "Teebo",
+    "url": "//swgoh.gg/units/teebo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VANGUARDTEMPLEGUARD",
+    "name": "Temple Guard",
+    "url": "//swgoh.gg/units/temple-guard/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ARMORER",
+    "name": "The Armorer",
+    "url": "//swgoh.gg/units/the-armorer/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "THEMANDALORIAN",
+    "name": "The Mandalorian",
+    "url": "//swgoh.gg/units/the-mandalorian/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "THEMANDALORIANBESKARARMOR",
+    "name": "The Mandalorian (Beskar Armor)",
+    "url": "//swgoh.gg/units/the-mandalorian-beskar-armor/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "GLMANDOGROGU",
+    "name": "The Mandalorian and Grogu",
+    "url": "//swgoh.gg/units/the-mandalorian-and-grogu/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "THERONIN",
+    "name": "The Ronin",
+    "url": "//swgoh.gg/units/the-ronin/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "STRANGER",
+    "name": "The Stranger",
+    "url": "//swgoh.gg/units/the-stranger/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "THIRDSISTER",
+    "name": "Third Sister",
+    "url": "//swgoh.gg/units/third-sister/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "C3POCHEWBACCA",
+    "name": "Threepio & Chewie",
+    "url": "//swgoh.gg/units/threepio-chewie/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TUSKENCHIEFTAIN",
+    "name": "Tusken Chieftain",
+    "url": "//swgoh.gg/units/tusken-chieftain/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TUSKENRAIDER",
+    "name": "Tusken Raider",
+    "url": "//swgoh.gg/units/tusken-raider/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TUSKENSHAMAN",
+    "name": "Tusken Shaman",
+    "url": "//swgoh.gg/units/tusken-shaman/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "TUSKENHUNTRESS",
+    "name": "Tusken Warrior",
+    "url": "//swgoh.gg/units/tusken-warrior/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "URORRURRR",
+    "name": "URoRRuR'R'R",
+    "url": "//swgoh.gg/units/urorrurrr/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "UGNAUGHT",
+    "name": "Ugnaught",
+    "url": "//swgoh.gg/units/ugnaught/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "YOUNGCHEWBACCA",
+    "name": "Vandor Chewbacca",
+    "url": "//swgoh.gg/units/vandor-chewbacca/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VANE",
+    "name": "Vane",
+    "url": "//swgoh.gg/units/vane/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VEL",
+    "name": "Vel Sartha",
+    "url": "//swgoh.gg/units/vel-sartha/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SMUGGLERCHEWBACCA",
+    "name": "Veteran Smuggler Chewbacca",
+    "url": "//swgoh.gg/units/veteran-smuggler-chewbacca/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "SMUGGLERHAN",
+    "name": "Veteran Smuggler Han Solo",
+    "url": "//swgoh.gg/units/veteran-smuggler-han-solo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "VISASMARR",
+    "name": "Visas Marr",
+    "url": "//swgoh.gg/units/visas-marr/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "WAMPA",
+    "name": "Wampa",
+    "url": "//swgoh.gg/units/wampa/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "WATTAMBOR",
+    "name": "Wat Tambor",
+    "url": "//swgoh.gg/units/wat-tambor/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "WEDGEANTILLES",
+    "name": "Wedge Antilles",
+    "url": "//swgoh.gg/units/wedge-antilles/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "WICKET",
+    "name": "Wicket",
+    "url": "//swgoh.gg/units/wicket/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "BADBATCHWRECKER",
+    "name": "Wrecker",
+    "url": "//swgoh.gg/units/wrecker/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "WRECKERS3",
+    "name": "Wrecker (Mercenary)",
+    "url": "//swgoh.gg/units/wrecker-mercenary/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "YODACHEWBACCA",
+    "name": "Yoda & Chewie",
+    "url": "//swgoh.gg/units/yoda-chewie/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "YODADSV",
+    "name": "Yoda (Dark Side Vision)",
+    "url": "//swgoh.gg/units/yoda-dark-side-vision/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "YOUNGHAN",
+    "name": "Young Han Solo",
+    "url": "//swgoh.gg/units/young-han-solo/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "YOUNGLANDO",
+    "name": "Young Lando Calrissian",
+    "url": "//swgoh.gg/units/young-lando-calrissian/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ZAALBAR",
+    "name": "Zaalbar",
+    "url": "//swgoh.gg/units/zaalbar/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ZAMWESELL",
+    "name": "Zam Wesell",
+    "url": "//swgoh.gg/units/zam-wesell/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "RANGERZEB",
+    "name": "Zeb Orrelios (New Republic Pilot)",
+    "url": "//swgoh.gg/units/zeb-orrelios-new-republic-pilot/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ZORIIBLISS_V2",
+    "name": "Zorii Bliss",
+    "url": "//swgoh.gg/units/zorii-bliss/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "ZUCKUSS",
+    "name": "Zuckuss",
+    "url": "//swgoh.gg/units/zuckuss/",
+    "combat_type": 1
+  },
+  {
+    "base_id": "JEDISTARFIGHTERAHSOKATANO",
+    "name": "Ahsoka Tano's Jedi Starfighter",
+    "url": "//swgoh.gg/units/ahsoka-tanos-jedi-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "JEDISTARFIGHTERANAKIN",
+    "name": "Anakin's Eta-2 Starfighter",
+    "url": "//swgoh.gg/units/anakins-eta-2-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "SITHBOMBER",
+    "name": "B-28 Extinction-class Bomber",
+    "url": "//swgoh.gg/units/b-28-extinction-class-bomber/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "YWINGCLONEWARS",
+    "name": "BTL-B Y-wing Starfighter",
+    "url": "//swgoh.gg/units/btl-b-y-wing-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "XWINGRED3",
+    "name": "Biggs Darklighter's X-wing",
+    "url": "//swgoh.gg/units/biggs-darklighters-x-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "UWINGSCARIF",
+    "name": "Bistan's U-wing",
+    "url": "//swgoh.gg/units/bistans-u-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "UWINGROGUEONE",
+    "name": "Cassian's U-wing",
+    "url": "//swgoh.gg/units/cassians-u-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALCHIMAERA",
+    "name": "Chimaera",
+    "url": "//swgoh.gg/units/chimaera/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "ARC170CLONESERGEANT",
+    "name": "Clone Sergeant's ARC-170",
+    "url": "//swgoh.gg/units/clone-sergeants-arc-170/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "COMEUPPANCE",
+    "name": "Comeuppance",
+    "url": "//swgoh.gg/units/comeuppance/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "EBONHAWK",
+    "name": "Ebon Hawk",
+    "url": "//swgoh.gg/units/ebon-hawk/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "EMPERORSSHUTTLE",
+    "name": "Emperor's Shuttle",
+    "url": "//swgoh.gg/units/emperors-shuttle/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALJEDICRUISER",
+    "name": "Endurance",
+    "url": "//swgoh.gg/units/endurance/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALEXECUTOR",
+    "name": "Executor",
+    "url": "//swgoh.gg/units/executor/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALSTARDESTROYER",
+    "name": "Executrix",
+    "url": "//swgoh.gg/units/executrix/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALFINALIZER",
+    "name": "Finalizer",
+    "url": "//swgoh.gg/units/finalizer/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEFIGHTERFOSF",
+    "name": "First Order SF TIE Fighter",
+    "url": "//swgoh.gg/units/first-order-sf-tie-fighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEFIGHTERFIRSTORDER",
+    "name": "First Order TIE Fighter",
+    "url": "//swgoh.gg/units/first-order-tie-fighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "FURYCLASSINTERCEPTOR",
+    "name": "Fury-class Interceptor",
+    "url": "//swgoh.gg/units/fury-class-interceptor/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "GAUNTLETSTARFIGHTER",
+    "name": "Gauntlet Starfighter",
+    "url": "//swgoh.gg/units/gauntlet-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "GEONOSIANSTARFIGHTER2",
+    "name": "Geonosian Soldier's Starfighter",
+    "url": "//swgoh.gg/units/geonosian-soldiers-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "GEONOSIANSTARFIGHTER3",
+    "name": "Geonosian Spy's Starfighter",
+    "url": "//swgoh.gg/units/geonosian-spys-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "GHOST",
+    "name": "Ghost",
+    "url": "//swgoh.gg/units/ghost/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "MILLENNIUMFALCON",
+    "name": "Han's Millennium Falcon",
+    "url": "//swgoh.gg/units/hans-millennium-falcon/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALMONCALAMARICRUISER",
+    "name": "Home One",
+    "url": "//swgoh.gg/units/home-one/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "HOUNDSTOOTH",
+    "name": "Hound's Tooth",
+    "url": "//swgoh.gg/units/hounds-tooth/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "HYENABOMBER",
+    "name": "Hyena Bomber",
+    "url": "//swgoh.gg/units/hyena-bomber/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "IG2000",
+    "name": "IG-2000",
+    "url": "//swgoh.gg/units/ig-2000/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEBOMBERIMPERIAL",
+    "name": "Imperial TIE Bomber",
+    "url": "//swgoh.gg/units/imperial-tie-bomber/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEFIGHTERIMPERIAL",
+    "name": "Imperial TIE Fighter",
+    "url": "//swgoh.gg/units/imperial-tie-fighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "JEDISTARFIGHTERCONSULAR",
+    "name": "Jedi Consular's Starfighter",
+    "url": "//swgoh.gg/units/jedi-consulars-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "COMMANDSHUTTLE",
+    "name": "Kylo Ren's Command Shuttle",
+    "url": "//swgoh.gg/units/kylo-rens-command-shuttle/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "MILLENNIUMFALCONPRISTINE",
+    "name": "Lando's Millennium Falcon",
+    "url": "//swgoh.gg/units/landos-millennium-falcon/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALLEVIATHAN",
+    "name": "Leviathan",
+    "url": "//swgoh.gg/units/leviathan/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "MG100STARFORTRESSSF17",
+    "name": "MG-100 StarFortress SF-17",
+    "url": "//swgoh.gg/units/mg-100-starfortress-sf-17/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALMALEVOLENCE",
+    "name": "Malevolence",
+    "url": "//swgoh.gg/units/malevolence/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "MARAUDER",
+    "name": "Marauder",
+    "url": "//swgoh.gg/units/marauder/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "SITHSUPREMACYCLASS",
+    "name": "Mark VI Interceptor",
+    "url": "//swgoh.gg/units/mark-vi-interceptor/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALNEGOTIATOR",
+    "name": "Negotiator",
+    "url": "//swgoh.gg/units/negotiator/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "OUTRIDER",
+    "name": "Outrider",
+    "url": "//swgoh.gg/units/outrider/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "PHANTOM2",
+    "name": "Phantom II",
+    "url": "//swgoh.gg/units/phantom-ii/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "BLADEOFDORIN",
+    "name": "Plo Koon's Jedi Starfighter",
+    "url": "//swgoh.gg/units/plo-koons-jedi-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "XWINGBLACKONE",
+    "name": "Poe Dameron's X-wing",
+    "url": "//swgoh.gg/units/poe-damerons-x-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALPROFUNDITY",
+    "name": "Profundity",
+    "url": "//swgoh.gg/units/profundity/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "PUNISHINGONE",
+    "name": "Punishing One",
+    "url": "//swgoh.gg/units/punishing-one/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "CAPITALRADDUS",
+    "name": "Raddus",
+    "url": "//swgoh.gg/units/raddus/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "RAVENSCLAW",
+    "name": "Raven's Claw",
+    "url": "//swgoh.gg/units/ravens-claw/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "RAZORCREST",
+    "name": "Razor Crest",
+    "url": "//swgoh.gg/units/razor-crest/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "BWINGREBEL",
+    "name": "Rebel B-wing",
+    "url": "//swgoh.gg/units/rebel-b-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "YWINGREBEL",
+    "name": "Rebel Y-wing",
+    "url": "//swgoh.gg/units/rebel-y-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "XWINGRESISTANCE",
+    "name": "Resistance X-wing",
+    "url": "//swgoh.gg/units/resistance-x-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "ARC170REX",
+    "name": "Rex's ARC-170",
+    "url": "//swgoh.gg/units/rexs-arc-170/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "MILLENNIUMFALCONEP7",
+    "name": "Rey's Millennium Falcon",
+    "url": "//swgoh.gg/units/reys-millennium-falcon/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "ROGUEONESHIP",
+    "name": "Rogue One",
+    "url": "//swgoh.gg/units/rogue-one/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "SITHINFILTRATOR",
+    "name": "Scimitar",
+    "url": "//swgoh.gg/units/scimitar/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "SCYTHE",
+    "name": "Scythe",
+    "url": "//swgoh.gg/units/scythe/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "SITHFIGHTER",
+    "name": "Sith Fighter",
+    "url": "//swgoh.gg/units/sith-fighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "SLAVE1",
+    "name": "Slave I",
+    "url": "//swgoh.gg/units/slave-i/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "GEONOSIANSTARFIGHTER1",
+    "name": "Sun Fac's Geonosian Starfighter",
+    "url": "//swgoh.gg/units/sun-facs-geonosian-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEADVANCED",
+    "name": "TIE Advanced x1",
+    "url": "//swgoh.gg/units/tie-advanced-x1/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEDAGGER",
+    "name": "TIE Dagger",
+    "url": "//swgoh.gg/units/tie-dagger/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEDEFENDER",
+    "name": "TIE Defender",
+    "url": "//swgoh.gg/units/tie-defender/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "FIRSTORDERTIEECHELON",
+    "name": "TIE Echelon",
+    "url": "//swgoh.gg/units/tie-echelon/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEREAPER",
+    "name": "TIE Reaper",
+    "url": "//swgoh.gg/units/tie-reaper/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIESILENCER",
+    "name": "TIE Silencer",
+    "url": "//swgoh.gg/units/tie-silencer/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "TIEINTERCEPTOR",
+    "name": "TIE/IN Interceptor Prototype",
+    "url": "//swgoh.gg/units/tiein-interceptor-prototype/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "UMBARANSTARFIGHTER",
+    "name": "Umbaran Starfighter",
+    "url": "//swgoh.gg/units/umbaran-starfighter/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "VULTUREDROID",
+    "name": "Vulture Droid",
+    "url": "//swgoh.gg/units/vulture-droid/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "XWINGRED2",
+    "name": "Wedge Antilles's X-wing",
+    "url": "//swgoh.gg/units/wedge-antilless-x-wing/",
+    "combat_type": 2
+  },
+  {
+    "base_id": "XANADUBLOOD",
+    "name": "Xanadu Blood",
+    "url": "//swgoh.gg/units/xanadu-blood/",
+    "combat_type": 2
+  }
+]
