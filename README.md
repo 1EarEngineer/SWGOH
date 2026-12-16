@@ -12,17 +12,6 @@ A lightweight, Star Wars-themed web app that compares a *Star Wars: Galaxy of He
 * **Auto-Detected Store Currency & Selector:** Detects your regional currency from browser locale/timezone with a dropdown to switch currencies (`USD`, `EUR`, `GBP`, `CAD`, `AUD`, `JPY`, `BRL`, `MXN`, `INR`, `KRW`) or re-run auto-detection.
 * **Auto / Mobile / Desktop Layout Mode:** Adapts automatically to screen width or lets you force **Mobile** or **Desktop** view.
 
-## Hosting on GitHub Pages
-
-1. Place your HTML file in the root of `https://github.com/1EarEngineer/SWGOH` as `index.html`.
-2. In GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, select **Deploy from a branch**, choose `main` and `/ (root)`, and save.
-4. Your live site will be available at `https://1earengineer.github.io/SWGOH/`.
-
-## Updating Bundles
-
-As new Lightspeed Bundles rotate in and out on [`swgoh.gg/packs/`](https://swgoh.gg/packs/), update the `BUNDLES` array in `index.html` with each pack's `id`, `name`, `status` (`ACTIVE` or `UPCOMING`), `priceUsd`, and `units` list.
-
 ## Disclaimer
 
 This is an unofficial fan utility. *Star Wars*, *Star Wars: Galaxy of Heroes*, and related names and assets belong to Lucasfilm Ltd., Disney, Electronic Arts, and Capital Games.
