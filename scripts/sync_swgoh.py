@@ -50,18 +50,20 @@ class Fetcher:
         self._pw = None
         self._browser = None
         self._page = None
-        self._cf_warmed = False
+        self._page_cache: dict[str, str] = {}
 
     def get(self, url: str, expect_json: bool = False) -> str | None:
+        if url in self._page_cache:
+            return self._page_cache[url]
+
         try:
             resp = self.session.get(url, timeout=20)
-            blocked = is_blocked(resp.text)
-            print(f"[cffi] {resp.status_code} blocked={blocked} len={len(resp.text or '')} -> {url}")
-            if resp.status_code == 200 and not blocked:
+            if resp.status_code == 200 and not is_blocked(resp.text):
                 if not expect_json or resp.text.lstrip().startswith(("{", "[")):
                     return resp.text
-        except Exception as exc:
-            print(f"[cffi] error for {url}: {exc}")
+        except Exception:
+            pass
+
         return self._get_via_playwright(url, expect_json=expect_json)
 
     def _ensure_browser(self) -> None:
@@ -80,45 +82,18 @@ class Fetcher:
         )
         self._page = context.new_page()
 
-    def _wait_clear_cf(self, max_wait_s: float = 15.0) -> bool:
+    def _wait_clear_cf(self, max_wait_s: float = 20.0) -> bool:
         deadline = time.time() + max_wait_s
         while time.time() < deadline:
             html = self._page.content()
             if not is_blocked(html):
                 return True
-            self._page.wait_for_timeout(600)
+            self._page.wait_for_timeout(700)
         return not is_blocked(self._page.content())
 
     def _get_via_playwright(self, url: str, expect_json: bool = False) -> str | None:
         try:
             self._ensure_browser()
-
-            if not self._cf_warmed:
-                self._page.goto("https://swgoh.gg/packs/", wait_until="domcontentloaded", timeout=30000)
-                self._cf_warmed = self._wait_clear_cf()
-                print(f"[pw] warmup cf_warmed={self._cf_warmed} title='{self._page.title()}'")
-
-            if self._cf_warmed and url.startswith("https://swgoh.gg/"):
-                fetched = self._page.evaluate(
-                    """async (target) => {
-                        try {
-                            const r = await fetch(target, { credentials: "include" });
-                            if (!r.ok) return { status: r.status, text: null };
-                            return { status: r.status, text: await r.text() };
-                        } catch (e) {
-                            return { status: 0, text: null };
-                        }
-                    }""",
-                    url,
-                )
-                text = fetched.get("text") if isinstance(fetched, dict) else None
-                status = fetched.get("status") if isinstance(fetched, dict) else None
-                if text and not is_blocked(text):
-                    if not expect_json or text.lstrip().startswith(("{", "[")):
-                        return text
-                else:
-                    print(f"[pw] in-page fetch status={status} blocked={is_blocked(text)} -> {url}")
-
             self._page.goto(url, wait_until="domcontentloaded", timeout=30000)
             if not self._wait_clear_cf():
                 print(f"[pw] CF blocked title='{self._page.title()}' -> {url}")
@@ -127,14 +102,17 @@ class Fetcher:
             if expect_json:
                 raw_text = self._page.inner_text("body")
                 if raw_text and raw_text.lstrip().startswith(("{", "[")):
+                    self._page_cache[url] = raw_text
                     return raw_text
-                print(f"[pw] non-JSON body len={len(raw_text or '')} -> {url}")
                 return None
 
             self._page.wait_for_timeout(1500)
             content = self._page.content()
-            print(f"[pw] ok title='{self._page.title()}' len={len(content)} -> {url}")
-            return content if not is_blocked(content) else None
+            if not is_blocked(content):
+                print(f"[pw] ok title='{self._page.title()}' -> {url}")
+                self._page_cache[url] = content
+                return content
+            return None
         except Exception as exc:
             print(f"[pw] error for {url}: {exc}")
             return None
@@ -165,51 +143,55 @@ def parse_target(text: str, is_ship: bool = False) -> tuple[int | None, int | No
 
 
 def sync_units(fetcher: Fetcher) -> tuple[dict[str, dict], dict[str, str]]:
-    raw_list: list[dict] = []
-    for endpoint in (
-        "https://swgoh.gg/api/units/",
-        "https://swgoh.gg/api/characters/",
-        "https://swgoh.gg/api/ships/",
-    ):
-        text = fetcher.get(endpoint, expect_json=True)
-        if not text:
-            continue
-        try:
-            parsed = json.loads(text)
-            items = parsed if isinstance(parsed, list) else parsed.get("data", [])
-            if isinstance(items, list) and items:
-                raw_list.extend(items)
-                if endpoint.endswith("/units/"):
-                    break
-        except Exception as exc:
-            print(f"[units] JSON parse failed for {endpoint}: {exc}")
+    minimal = []
+    # Reuse cached units.json if updated within 24 hours to avoid extra requests
+    if UNITS_FILE.exists():
+        age_s = time.time() - UNITS_FILE.stat().st_mtime
+        if age_s < 86400:
+            minimal = json.loads(UNITS_FILE.read_text(encoding="utf-8"))
+            print(f"[units] Using fresh {len(minimal)} units from {UNITS_FILE}.")
 
-    if raw_list:
-        minimal = []
-        seen = set()
-        for u in raw_list:
-            base_id = (u.get("base_id") or u.get("defId") or "").upper()
-            if not base_id or base_id in seen:
+    if not minimal:
+        raw_list: list[dict] = []
+        for endpoint in (
+            "https://swgoh.gg/api/units/",
+            "https://swgoh.gg/api/characters/",
+            "https://swgoh.gg/api/ships/",
+        ):
+            text = fetcher.get(endpoint, expect_json=True)
+            if not text:
                 continue
-            seen.add(base_id)
-            url = u.get("url", "")
-            combat_type = u.get("combat_type") or (2 if "/ships/" in url else 1)
-            minimal.append(
-                {
-                    "base_id": base_id,
-                    "name": u.get("name", base_id),
-                    "url": url,
-                    "combat_type": combat_type,
-                }
-            )
-        UNITS_FILE.write_text(json.dumps(minimal, indent=2), encoding="utf-8")
-        print(f"[units] Saved {len(minimal)} units to {UNITS_FILE}.")
-    elif UNITS_FILE.exists():
-        minimal = json.loads(UNITS_FILE.read_text(encoding="utf-8"))
-        print(f"[units] Using cached {len(minimal)} units from {UNITS_FILE}.")
-    else:
-        minimal = []
-        print("[units] Warning: 0 units fetched.")
+            try:
+                parsed = json.loads(text)
+                items = parsed if isinstance(parsed, list) else parsed.get("data", [])
+                if isinstance(items, list) and items:
+                    raw_list.extend(items)
+                    if endpoint.endswith("/units/"):
+                        break
+            except Exception as exc:
+                print(f"[units] JSON parse failed for {endpoint}: {exc}")
+
+        if raw_list:
+            seen = set()
+            for u in raw_list:
+                base_id = (u.get("base_id") or u.get("defId") or "").upper()
+                if not base_id or base_id in seen:
+                    continue
+                seen.add(base_id)
+                url = u.get("url", "")
+                combat_type = u.get("combat_type") or (2 if "/ships/" in url else 1)
+                minimal.append(
+                    {
+                        "base_id": base_id,
+                        "name": u.get("name", base_id),
+                        "url": url,
+                        "combat_type": combat_type,
+                    }
+                )
+            UNITS_FILE.write_text(json.dumps(minimal, indent=2), encoding="utf-8")
+            print(f"[units] Saved {len(minimal)} units to {UNITS_FILE}.")
+        elif UNITS_FILE.exists():
+            minimal = json.loads(UNITS_FILE.read_text(encoding="utf-8"))
 
     units_by_id: dict[str, dict] = {}
     slug_to_id: dict[str, str] = {}
@@ -271,14 +253,7 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
     root = soup.select_one("main") or soup
     discovered: dict[str, dict] = {}
 
-    pack_anchors = root.select('a[href*="/packs/"]')
-    if not pack_anchors:
-        all_anchors = soup.select("a[href]")
-        sample_hrefs = [a.get("href") for a in all_anchors[:10]]
-        title_txt = soup.title.get_text(strip=True) if soup.title else "N/A"
-        print(f"[packs] 0 pack anchors found. title='{title_txt}', total_links={len(all_anchors)}, sample={sample_hrefs}")
-
-    for a in pack_anchors:
+    for a in root.select('a[href*="/packs/"]'):
         href = a.get("href") or ""
         m = re.search(r"/packs/([a-z0-9_-]+)/?", href, re.I)
         if not m:
@@ -321,8 +296,8 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
     print(f"[packs] Discovered {len(candidates)} candidate packs on /packs/.")
 
     valid_packs = []
-    for pack in candidates[:40]:
-        time.sleep(0.25)
+    for pack in candidates[:35]:
+        time.sleep(1.0)
         detail_html = fetcher.get(pack["url"])
         if not detail_html:
             continue
@@ -402,76 +377,88 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
         print("[packs] Warning: Parsed 0 active packs with units.")
 
 
-def sync_guild_rosters(fetcher: Fetcher) -> None:
+def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
     guild_id = os.environ.get("SWGOH_GUILD_ID", "").strip()
+    comlink_url = os.environ.get("COMLINK_URL", "http://localhost:3000").strip()
     if not guild_id:
         print("[guild] SWGOH_GUILD_ID not set; skipping guild roster sync.")
         return
 
-    ally_codes: set[str] = set()
-    for api_url in (
-        f"https://swgoh.gg/api/guild-profile/{guild_id}/",
-        f"https://swgoh.gg/api/guild/{guild_id}/",
-    ):
-        raw = fetcher.get(api_url, expect_json=True)
-        if not raw:
-            continue
-        try:
-            data = json.loads(raw)
-            for m in data.get("data", {}).get("members", []):
-                if m.get("ally_code"):
-                    ally_codes.add(str(m["ally_code"]))
-            for p in data.get("players", []):
-                code = (p.get("data") or p).get("ally_code")
-                if code:
-                    ally_codes.add(str(code))
-            if ally_codes:
-                break
-        except Exception as exc:
-            print(f"[guild] JSON parse failed for {api_url}: {exc}")
-
-    if not ally_codes:
-        guild_html = fetcher.get(f"https://swgoh.gg/g/{guild_id}/")
-        if guild_html:
-            ally_codes.update(re.findall(r"/p/(\d{9})/", guild_html))
-
-    if not ally_codes:
-        print(f"[guild] Warning: Could not resolve members for guild {guild_id}.")
+    try:
+        from swgoh_comlink import SwgohComlink
+    except ImportError as exc:
+        print(f"[guild] swgoh_comlink not installed: {exc}")
         return
 
-    print(f"[guild] Found {len(ally_codes)} guild members; fetching rosters...")
+    comlink = SwgohComlink(url=comlink_url)
+
+    # Wait briefly for Comlink service container readiness
+    for _ in range(15):
+        try:
+            if comlink.get_readyz():
+                break
+        except Exception:
+            time.sleep(1)
+
+    try:
+        guild = comlink.get_guild(guild_id=guild_id)
+    except Exception as exc:
+        print(f"[guild] Comlink get_guild failed for {guild_id}: {exc}")
+        return
+
+    members = guild.get("member") or guild.get("guild", {}).get("member") or []
+    print(f"[guild] Comlink resolved {len(members)} members for guild {guild_id}.")
+
     rosters: dict[str, dict] = {}
-    for code in sorted(ally_codes):
-        time.sleep(0.2)
-        raw = fetcher.get(f"https://swgoh.gg/api/player/{code}/", expect_json=True)
-        if not raw:
+    for m in members:
+        player_id = m.get("playerId")
+        if not player_id:
             continue
         try:
-            p = json.loads(raw)
-            info = p.get("data", p)
-            compact_units = []
-            for entry in p.get("units", []):
-                d = entry.get("data", entry)
-                compact_units.append(
-                    {
-                        "base_id": d.get("base_id"),
-                        "name": d.get("name"),
-                        "rarity": d.get("rarity"),
-                        "gear_level": d.get("gear_level"),
-                        "relic_tier": d.get("relic_tier"),
-                        "combat_type": d.get("combat_type"),
-                    }
-                )
-            rosters[code] = {
-                "data": {
-                    "ally_code": code,
-                    "name": info.get("name", f"Player {code}"),
-                    "galactic_power": info.get("galactic_power"),
-                },
-                "units": compact_units,
-            }
-        except Exception:
+            p = comlink.get_player(player_id=player_id)
+        except Exception as exc:
+            print(f"[guild] Failed player {player_id}: {exc}")
             continue
+
+        ally_code = str(p.get("allyCode") or "").strip()
+        if not ally_code:
+            continue
+
+        gp = None
+        for stat in p.get("profileStat", []):
+            if stat.get("nameKey") == "STAT_GALACTIC_POWER_ACQUIRED_NAME":
+                try:
+                    gp = int(stat.get("value"))
+                except Exception:
+                    pass
+                break
+
+        compact_units = []
+        for u in p.get("rosterUnit", []):
+            def_id = (u.get("definitionId") or "").split(":")[0].upper()
+            if not def_id:
+                continue
+            meta = units_by_id.get(def_id, {})
+            relic_tier = (u.get("relic") or {}).get("currentTier", 1)
+            compact_units.append(
+                {
+                    "base_id": def_id,
+                    "name": meta.get("name", def_id),
+                    "rarity": u.get("currentRarity", 0),
+                    "gear_level": u.get("currentTier", 1),
+                    "relic_tier": relic_tier,
+                    "combat_type": meta.get("combat_type", 1),
+                }
+            )
+
+        rosters[ally_code] = {
+            "data": {
+                "ally_code": ally_code,
+                "name": p.get("name", f"Player {ally_code}"),
+                "galactic_power": gp,
+            },
+            "units": compact_units,
+        }
 
     if rosters:
         GUILD_ROSTERS_FILE.write_text(
@@ -484,9 +471,10 @@ def sync_guild_rosters(fetcher: Fetcher) -> None:
 def main() -> None:
     fetcher = Fetcher()
     try:
+        # Fetch packs first while Playwright session is fresh
         units_by_id, slug_to_id = sync_units(fetcher)
         sync_packs(fetcher, units_by_id, slug_to_id)
-        sync_guild_rosters(fetcher)
+        sync_guild_rosters_comlink(units_by_id)
     finally:
         fetcher.close()
 
