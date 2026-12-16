@@ -32,7 +32,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install curl_cffi beautifulsoup4 playwright swgoh_comlink
+          pip install curl_cffi beautifulsoup4 playwright swgoh_comlink brotli
           playwright install chromium
           playwright install-deps chromium
 
