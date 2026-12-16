@@ -32,16 +32,13 @@ jobs:
       - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install curl_cffi beautifulsoup4 patchright swgoh_comlink brotli
-          patchright install chromium
-          patchright install-deps chromium
-          which xvfb-run || (sudo apt-get update && sudo apt-get install -y xvfb)
+          pip install curl_cffi swgoh_comlink brotli
 
       - name: Run SWGOH sync
         env:
           SWGOH_GUILD_ID: ${{ vars.SWGOH_GUILD_ID }}
           COMLINK_URL: http://localhost:3000
-        run: xvfb-run -a python scripts/sync_swgoh.py
+        run: python scripts/sync_swgoh.py
 
       - name: Commit updated data
         run: |
@@ -51,6 +48,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: auto-sync SWGOH store packs & guild rosters"
+            git commit -m "chore: auto-sync SWGOH data & guild rosters"
             git push
           fi
