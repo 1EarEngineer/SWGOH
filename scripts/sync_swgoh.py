@@ -55,9 +55,6 @@ def expand_bundle_tokens(text: str) -> list[str]:
 class Fetcher:
     def __init__(self) -> None:
         self.session = cffi_requests.Session(impersonate="chrome")
-        self._pw = None
-        self._browser = None
-        self._page = None
 
     def get_raw_bytes(self, url: str) -> bytes | None:
         try:
@@ -68,43 +65,44 @@ class Fetcher:
             print(f"[raw] error for {url}: {exc}")
         return None
 
-    def get_html_playwright(self, url: str) -> str | None:
+    def get_html_patchright(self, url: str, attempts: int = 3) -> str | None:
         try:
+            from patchright.sync_api import sync_playwright
+        except ImportError:
             from playwright.sync_api import sync_playwright
 
-            if self._page is None:
-                self._pw = sync_playwright().start()
-                self._browser = self._pw.chromium.launch(headless=True)
-                context = self._browser.new_context(
-                    user_agent=(
-                        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                        "AppleWebKit/537.36 (KHTML, like Gecko) "
-                        "Chrome/131.0.0.0 Safari/537.36"
+        has_display = bool(os.environ.get("DISPLAY"))
+
+        for attempt in range(1, attempts + 1):
+            try:
+                with sync_playwright() as p:
+                    browser = p.chromium.launch(
+                        headless=not has_display,
+                        args=["--no-sandbox", "--disable-dev-shm-usage"],
                     )
-                )
-                self._page = context.new_page()
+                    context = browser.new_context(viewport={"width": 1366, "height": 900}, locale="en-US")
+                    page = context.new_page()
+                    page.goto(url, wait_until="domcontentloaded", timeout=35000)
 
-            self._page.goto(url, wait_until="domcontentloaded", timeout=30000)
-            deadline = time.time() + 20.0
-            while time.time() < deadline:
-                html = self._page.content()
-                if not is_blocked(html):
-                    self._page.wait_for_timeout(1500)
-                    content = self._page.content()
-                    if not is_blocked(content):
-                        print(f"[pw] ok title='{self._page.title()}' -> {url}")
-                        return content
-                self._page.wait_for_timeout(700)
-            print(f"[pw] CF blocked title='{self._page.title()}' -> {url}")
-        except Exception as exc:
-            print(f"[pw] error for {url}: {exc}")
+                    deadline = time.time() + 25.0
+                    while time.time() < deadline:
+                        html = page.content()
+                        if not is_blocked(html):
+                            page.wait_for_timeout(1500)
+                            content = page.content()
+                            if not is_blocked(content):
+                                print(f"[pw] ok (attempt {attempt}) title='{page.title()}' -> {url}")
+                                browser.close()
+                                return content
+                        page.wait_for_timeout(800)
+
+                    print(f"[pw] CF blocked (attempt {attempt}/{attempts}) title='{page.title()}' -> {url}")
+                    browser.close()
+            except Exception as exc:
+                print(f"[pw] error (attempt {attempt}/{attempts}) for {url}: {exc}")
+            time.sleep(2 * attempt)
+
         return None
-
-    def close(self) -> None:
-        if self._browser:
-            self._browser.close()
-        if self._pw:
-            self._pw.stop()
 
 
 def fetch_gamedata_json(fetcher: Fetcher, filename: str):
@@ -177,7 +175,6 @@ def load_units_from_gamedata(fetcher: Fetcher, loc: dict[str, str]) -> dict[str,
 def normalize_gamedata_relic(val: int | None) -> int | None:
     if not isinstance(val, int) or val <= 0:
         return None
-    # Comlink relicTier: 2 = R0, 3 = R1, ..., 11 = R9
     if val >= 3:
         return min(9, val - 2)
     return None
@@ -198,14 +195,12 @@ def extract_unit_upgrades_from_obj(
     if not isinstance(obj, dict):
         return
 
-    # Follow unitUpgrade references if present
     for ref_key in ("unitUpgradeId", "upgradeId"):
         ref_val = obj.get(ref_key)
         if isinstance(ref_val, str) and ref_val in upgrade_defs and ref_val not in visited_refs:
             visited_refs.add(ref_val)
             extract_unit_upgrades_from_obj(upgrade_defs[ref_val], units_by_id, upgrade_defs, found, visited_refs)
 
-    # Check if this dict represents a unit or unit upgrade
     raw_unit = None
     for k in ("unitId", "baseId", "unitBaseId", "defId", "characterId", "id"):
         v = obj.get(k)
@@ -271,7 +266,6 @@ def build_gamedata_bundles(fetcher: Fetcher, loc: dict[str, str], units_by_id: d
                 kv = entry.get(key_field)
                 if isinstance(kv, str) and kv in loc:
                     titles.append(loc[kv])
-            # Also inspect nested loc keys inside tabs/elements
             for k, v in entry.items():
                 if isinstance(v, str) and k.endswith("Key") and v in loc and "desc" not in k.lower():
                     titles.append(loc[v])
@@ -348,7 +342,7 @@ def match_pack_to_gamedata(pack: dict, gd_bundles: list[dict]) -> dict | None:
 def sync_packs(fetcher: Fetcher, loc: dict[str, str], units_by_id: dict[str, dict]) -> None:
     gd_bundles = build_gamedata_bundles(fetcher, loc, units_by_id)
 
-    html = fetcher.get_html_playwright("https://swgoh.gg/packs/")
+    html = fetcher.get_html_patchright("https://swgoh.gg/packs/")
     if not html:
         print("[packs] Warning: Could not fetch swgoh.gg/packs/.")
         return
@@ -404,7 +398,6 @@ def sync_packs(fetcher: Fetcher, loc: dict[str, str], units_by_id: dict[str, dic
             print(f"[packs] Unmatched active pack: {pack['name']} (${pack['priceUsd']})")
             continue
 
-        # Fallback: if summary explicitly states Relic tier and gamedata entry lacked relicTier
         relic_hint = re.search(r"relic\s*(?:level|tier)?\s*(\d+)", pack["summary"], re.I)
         hint_relic = min(9, max(1, int(relic_hint.group(1)))) if relic_hint else None
 
@@ -505,7 +498,7 @@ def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
 
         rosters[ally_code] = {
             "data": {
-                "ally_code": ally_code,
+                "ally_code": code_val if (code_val := ally_code) else ally_code,
                 "name": p.get("name", f"Player {ally_code}"),
                 "galactic_power": gp,
             },
@@ -522,13 +515,10 @@ def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
 
 def main() -> None:
     fetcher = Fetcher()
-    try:
-        loc = load_localization(fetcher)
-        units_by_id = load_units_from_gamedata(fetcher, loc)
-        sync_packs(fetcher, loc, units_by_id)
-        sync_guild_rosters_comlink(units_by_id)
-    finally:
-        fetcher.close()
+    loc = load_localization(fetcher)
+    units_by_id = load_units_from_gamedata(fetcher, loc)
+    sync_packs(fetcher, loc, units_by_id)
+    sync_guild_rosters_comlink(units_by_id)
 
 
 if __name__ == "__main__":
