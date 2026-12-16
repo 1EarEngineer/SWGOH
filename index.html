@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phantom Eclipse — Live SWGOH Pack &amp; Upgrade Value Checker</title>
+  <title>Phantom Eclipse — SWGOH Pack &amp; Upgrade Value Checker</title>
   <style>
     :root {
       --bg-void: #090e12;
@@ -26,9 +26,7 @@
       --radius: 12px;
       --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background:
@@ -41,302 +39,69 @@
       padding: 18px 14px 56px;
       transition: background 0.25s ease;
     }
-
     .container { max-width: 1120px; margin: 0 auto; transition: max-width 0.2s ease; }
-
     header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
       padding: 18px 20px;
       background: linear-gradient(135deg, rgba(22, 34, 44, 0.96), rgba(11, 18, 24, 0.98));
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      margin-bottom: 18px;
+      border: 1px solid var(--border-strong); border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 18px;
     }
-
-    .brand-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 4px;
-    }
-
-    .guild-tag {
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent-primary);
-      font-weight: 800;
-    }
-
-    .season-pill {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 2px 9px;
-      border-radius: 999px;
-      background: rgba(83, 197, 209, 0.14);
-      color: var(--accent-secondary);
-      border: 1px solid var(--border-subtle);
-    }
-
-    h1 {
-      font-size: clamp(1.35rem, 3vw, 1.85rem);
-      font-weight: 800;
-      letter-spacing: 0.01em;
-    }
-
+    .brand-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
+    .guild-tag { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-primary); font-weight: 800; }
+    .season-pill { font-size: 0.72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: rgba(83, 197, 209, 0.14); color: var(--accent-secondary); border: 1px solid var(--border-subtle); }
+    h1 { font-size: clamp(1.35rem, 3vw, 1.85rem); font-weight: 800; letter-spacing: 0.01em; }
     .subtitle { color: var(--text-muted); font-size: 0.9rem; margin-top: 2px; }
-
-    .header-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .control-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    select, input[type="text"] {
-      background: var(--bg-void);
-      color: var(--text-main);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 8px 10px;
-      font-size: 0.9rem;
-      outline: none;
-      font-family: inherit;
-    }
-
+    .header-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .control-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 999px; padding: 6px 12px; font-size: 0.8rem; color: var(--text-muted); }
+    select, input[type="text"] { background: var(--bg-void); color: var(--text-main); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 8px 10px; font-size: 0.9rem; outline: none; font-family: inherit; }
     select:focus, input[type="text"]:focus { border-color: var(--accent-primary); }
-
-    button {
-      cursor: pointer;
-      border: 1px solid var(--border-subtle);
-      background: var(--bg-card-alt);
-      color: var(--text-main);
-      border-radius: 8px;
-      padding: 8px 13px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      transition: all 0.15s ease;
-    }
-
+    button { cursor: pointer; border: 1px solid var(--border-subtle); background: var(--bg-card-alt); color: var(--text-main); border-radius: 8px; padding: 8px 13px; font-size: 0.85rem; font-weight: 600; transition: all 0.15s ease; }
     button:hover:not(:disabled) { border-color: var(--accent-primary); color: var(--accent-primary); }
     button:disabled { opacity: 0.6; cursor: wait; }
-
-    button.primary {
-      background: linear-gradient(180deg, var(--accent-primary), #c9791c);
-      color: #090e12;
-      border-color: var(--accent-primary);
-      font-weight: 800;
-    }
-
+    button.primary { background: linear-gradient(180deg, var(--accent-primary), #c9791c); color: #090e12; border-color: var(--accent-primary); font-weight: 800; }
     button.primary:hover:not(:disabled) { filter: brightness(1.06); color: #090e12; }
-
-    .lookup-panel {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow);
-    }
-
+    .lookup-panel { background: var(--bg-panel); border: 1px solid var(--border-subtle); border-radius: var(--radius); padding: 16px; margin-bottom: 18px; box-shadow: var(--shadow); }
     .lookup-row { display: flex; flex-wrap: wrap; gap: 10px; }
-    .lookup-row input { flex: 1 1 260px; }
-
-    .feed-source-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border-subtle);
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    .status-line {
-      margin-top: 10px;
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      min-height: 20px;
-    }
-
+    .lookup-row input { flex: 1 1 240px; }
+    .feed-source-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-subtle); font-size: 0.8rem; color: var(--text-muted); }
+    .status-line { margin-top: 10px; font-size: 0.85rem; color: var(--text-muted); min-height: 20px; }
     .status-line.error { color: var(--red); }
     .status-line.ok { color: var(--green); }
-
-    .roster-banner {
-      display: none;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      background: var(--accent-soft);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius);
-      padding: 12px 16px;
-      margin-bottom: 18px;
-    }
-
+    .roster-banner { display: none; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; background: var(--accent-soft); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 18px; }
     .roster-banner.visible { display: flex; }
-
-    .section-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 22px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border-subtle);
-    }
-
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+    .filter-bar input { flex: 1 1 240px; }
+    .section-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 22px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border-subtle); }
     .section-heading h2 { font-size: 1.15rem; color: var(--accent-primary); }
     .section-heading span { font-size: 0.82rem; color: var(--text-muted); }
-
     .cards-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
     .cards-grid.desktop-cols { grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); }
-
-    .bundle-card {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius);
-      padding: 16px;
-      box-shadow: var(--shadow);
-    }
-
+    .bundle-card { background: var(--bg-panel); border: 1px solid var(--border-subtle); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
     .bundle-card.verdict-yes { border-left: 4px solid var(--green); }
     .bundle-card.verdict-maybe { border-left: 4px solid var(--yellow); }
     .bundle-card.verdict-no { border-left: 4px solid var(--red); opacity: 0.9; }
-
-    .card-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-    }
-
-    .rank-pill {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent-primary);
-      border: 1px solid var(--border-strong);
-      margin-bottom: 6px;
-    }
-
+    .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .rank-pill { display: inline-block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-primary); border: 1px solid var(--border-strong); margin-bottom: 6px; }
     .bundle-title { font-size: 1.12rem; font-weight: 700; }
     .bundle-meta { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; }
-
-    .badges-right {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .price-per-upgrade {
-      font-size: 0.88rem;
-      font-weight: 800;
-      padding: 5px 10px;
-      border-radius: 8px;
-      background: var(--accent-soft);
-      color: var(--accent-primary);
-      border: 1px solid var(--border-strong);
-    }
-
-    .verdict-badge {
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 5px 10px;
-      border-radius: 8px;
-    }
-
+    .badges-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .price-per-upgrade { font-size: 0.88rem; font-weight: 800; padding: 5px 10px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-primary); border: 1px solid var(--border-strong); }
+    .verdict-badge { font-size: 0.78rem; font-weight: 700; padding: 5px 10px; border-radius: 8px; }
     .verdict-badge.yes { background: var(--green-bg); color: var(--green); }
     .verdict-badge.maybe { background: var(--yellow-bg); color: var(--yellow); }
     .verdict-badge.no { background: var(--red-bg); color: var(--red); }
-
-    .stats-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .stat-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 8px 10px;
-    }
-
+    .stats-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-top: 12px; }
+    .stat-box { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 8px 10px; }
     .stat-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; }
     .stat-val { font-size: 1rem; font-weight: 700; margin-top: 2px; }
-
-    .card-actions {
-      margin-top: 12px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .unit-list {
-      margin-top: 12px;
-      border-top: 1px solid var(--border-subtle);
-      padding-top: 10px;
-      display: none;
-    }
-
+    .card-actions { margin-top: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+    .unit-list { margin-top: 12px; border-top: 1px solid var(--border-subtle); padding-top: 10px; display: none; }
     .unit-list.open { display: block; }
-
-    .unit-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 6px 8px;
-      border-radius: 6px;
-      font-size: 0.85rem;
-    }
-
+    .unit-row { display: flex; justify-content: space-between; gap: 10px; padding: 6px 8px; border-radius: 6px; font-size: 0.85rem; }
     .unit-row:nth-child(odd) { background: rgba(255, 255, 255, 0.02); }
     .unit-gain { color: var(--green); font-weight: 700; white-space: nowrap; }
     .unit-same { color: var(--text-muted); white-space: nowrap; }
-
-    .empty-state {
-      background: var(--bg-panel);
-      border: 1px dashed var(--border-subtle);
-      border-radius: var(--radius);
-      padding: 24px;
-      text-align: center;
-      color: var(--text-muted);
-    }
-
+    .empty-state { background: var(--bg-panel); border: 1px dashed var(--border-subtle); border-radius: var(--radius); padding: 24px; text-align: center; color: var(--text-muted); }
     a { color: var(--accent-secondary); text-decoration: none; }
     a:hover { text-decoration: underline; }
     code { color: var(--accent-secondary); }
@@ -351,29 +116,21 @@
           <span id="seasonBadge" class="season-pill">Era of Rogue One</span>
         </div>
         <h1 id="appTitle">Lightspeed &amp; Pack Value Checker</h1>
-        <p class="subtitle">Auto-synced SWGOH store packs &amp; live roster check &bull; Ranked lowest cost per upgrade first</p>
+        <p class="subtitle">Auto-synced SWGOH bundle catalog &amp; guild rosters &bull; Ranked by value</p>
       </div>
       <div class="header-controls">
-        <div class="control-pill">
-          <span>Season</span>
-          <select id="seasonSelect" aria-label="Season Theme"></select>
-        </div>
+        <div class="control-pill"><span>Season</span><select id="seasonSelect" aria-label="Season Theme"></select></div>
         <div class="control-pill">
           <span>Currency</span>
           <select id="currencySelect" aria-label="Currency">
-            <option value="USD">USD ($)</option>
-            <option value="EUR">EUR (&euro;)</option>
-            <option value="GBP">GBP (&pound;)</option>
-            <option value="CAD">CAD (CA$)</option>
-            <option value="AUD">AUD (A$)</option>
+            <option value="USD">USD ($)</option><option value="EUR">EUR (&euro;)</option>
+            <option value="GBP">GBP (&pound;)</option><option value="CAD">CAD (CA$)</option><option value="AUD">AUD (A$)</option>
           </select>
         </div>
         <div class="control-pill">
           <span>Layout</span>
           <select id="layoutSelect" aria-label="Layout">
-            <option value="auto">Auto</option>
-            <option value="mobile">Mobile</option>
-            <option value="desktop">Desktop</option>
+            <option value="auto">Auto</option><option value="mobile">Mobile</option><option value="desktop">Desktop</option>
           </select>
         </div>
       </div>
@@ -381,21 +138,14 @@
 
     <section class="lookup-panel">
       <div class="lookup-row">
-        <input
-          id="allyInput"
-          type="text"
-          placeholder="Enter 9-digit Ally Code (e.g. 123456789) or swgoh.gg/p/... URL"
-          autocomplete="off"
-        />
+        <input id="allyInput" type="text" placeholder="Enter 9-digit Ally Code (e.g. 123456789) or swgoh.gg/p/... URL" autocomplete="off" />
         <button id="scanBtn" class="primary" type="button">Check Pack Value</button>
       </div>
       <div class="feed-source-bar">
-        <span>Active Store Feed: Auto-synced to repo cache (<code>./data/packs.json</code>) via GitHub Actions</span>
-        <span id="packFeedStatus">Loading active packs...</span>
+        <span>Data Source: Auto-synced repo cache (<code>./data/packs.json</code> &amp; <code>./data/guild_rosters.json</code>)</span>
+        <span id="packFeedStatus">Loading synced data...</span>
       </div>
-      <div id="statusLine" class="status-line">
-        Enter a 9-digit ally code or swgoh.gg profile URL to evaluate upgrades for your roster.
-      </div>
+      <div id="statusLine" class="status-line">Enter a 9-digit ally code or swgoh.gg profile URL to evaluate bundle upgrades for your roster.</div>
     </section>
 
     <div id="rosterBanner" class="roster-banner">
@@ -407,138 +157,58 @@
       <a id="swgohProfileLink" href="#" target="_blank" rel="noopener noreferrer">View on swgoh.gg &rarr;</a>
     </div>
 
-    <main id="resultsArea">
-      <div class="empty-state">
-        Loading auto-synced store packs...
-      </div>
-    </main>
+    <div id="filterBar" class="filter-bar" style="display: none;">
+      <input id="packFilterInput" type="text" placeholder="Filter bundles by name or unit (e.g. Bad Batch, Pirate, Vader, Kenobi)..." autocomplete="off" />
+    </div>
+
+    <main id="resultsArea"><div class="empty-state">Loading auto-synced store bundles...</div></main>
   </div>
 
   <script>
-    // Optional: If you deploy a personal Cloudflare Worker proxy for external ally codes,
-    // set its base URL here (e.g. "https://swgoh-proxy.yourname.workers.dev/?url=").
     const DEDICATED_PROXY_URL = "";
 
     const SEASONS = {
-      rogue_one: {
-        label: "Era of Rogue One",
-        primary: "#f4a23c",
-        secondary: "#53c5d1",
-        bgVoid: "#090e12",
-        bgPanel: "#101921",
-        bgCard: "#16222c",
-        bgCardAlt: "#1c2b37",
-        borderSubtle: "rgba(126, 214, 223, 0.22)",
-        borderStrong: "rgba(244, 162, 60, 0.55)",
-        glowA: "rgba(83, 197, 209, 0.15)",
-        glowB: "rgba(244, 162, 60, 0.14)"
-      },
-      mando_grogu: {
-        label: "Era of The Mandalorian & Grogu",
-        primary: "#e88d38",
-        secondary: "#7cc69e",
-        bgVoid: "#0c0b09",
-        bgPanel: "#171410",
-        bgCard: "#211c16",
-        bgCardAlt: "#2b241c",
-        borderSubtle: "rgba(232, 141, 56, 0.25)",
-        borderStrong: "rgba(124, 198, 158, 0.55)",
-        glowA: "rgba(124, 198, 158, 0.14)",
-        glowB: "rgba(232, 141, 56, 0.16)"
-      },
-      myths_legends: {
-        label: "Era of Myths & Legends",
-        primary: "#c98bff",
-        secondary: "#5bb8ff",
-        bgVoid: "#0b0912",
-        bgPanel: "#141022",
-        bgCard: "#1c1630",
-        bgCardAlt: "#251d3f",
-        borderSubtle: "rgba(201, 139, 255, 0.25)",
-        borderStrong: "rgba(91, 184, 255, 0.55)",
-        glowA: "rgba(91, 184, 255, 0.15)",
-        glowB: "rgba(201, 139, 255, 0.15)"
-      },
-      new_republic: {
-        label: "Era of the New Republic",
-        primary: "#63b3ed",
-        secondary: "#f6ad55",
-        bgVoid: "#090d14",
-        bgPanel: "#101724",
-        bgCard: "#162032",
-        bgCardAlt: "#1e2b42",
-        borderSubtle: "rgba(99, 179, 237, 0.24)",
-        borderStrong: "rgba(246, 173, 85, 0.55)",
-        glowA: "rgba(246, 173, 85, 0.14)",
-        glowB: "rgba(99, 179, 237, 0.16)"
-      }
+      rogue_one: { label: "Era of Rogue One", primary: "#f4a23c", secondary: "#53c5d1", bgVoid: "#090e12", bgPanel: "#101921", bgCard: "#16222c", bgCardAlt: "#1c2b37", borderSubtle: "rgba(126, 214, 223, 0.22)", borderStrong: "rgba(244, 162, 60, 0.55)", glowA: "rgba(83, 197, 209, 0.15)", glowB: "rgba(244, 162, 60, 0.14)" },
+      mando_grogu: { label: "Era of The Mandalorian & Grogu", primary: "#e88d38", secondary: "#7cc69e", bgVoid: "#0c0b09", bgPanel: "#171410", bgCard: "#211c16", bgCardAlt: "#2b241c", borderSubtle: "rgba(232, 141, 56, 0.25)", borderStrong: "rgba(124, 198, 158, 0.55)", glowA: "rgba(124, 198, 158, 0.14)", glowB: "rgba(232, 141, 56, 0.16)" },
+      myths_legends: { label: "Era of Myths & Legends", primary: "#c98bff", secondary: "#5bb8ff", bgVoid: "#0b0912", bgPanel: "#141022", bgCard: "#1c1630", bgCardAlt: "#251d3f", borderSubtle: "rgba(201, 139, 255, 0.25)", borderStrong: "rgba(91, 184, 255, 0.55)", glowA: "rgba(91, 184, 255, 0.15)", glowB: "rgba(201, 139, 255, 0.15)" },
+      new_republic: { label: "Era of the New Republic", primary: "#63b3ed", secondary: "#f6ad55", bgVoid: "#090d14", bgPanel: "#101724", bgCard: "#162032", bgCardAlt: "#1e2b42", borderSubtle: "rgba(99, 179, 237, 0.24)", borderStrong: "rgba(246, 173, 85, 0.55)", glowA: "rgba(246, 173, 85, 0.14)", glowB: "rgba(99, 179, 237, 0.16)" }
     };
 
-    const CURRENCY_RATES = {
-      USD: { symbol: "$", rate: 1.0 },
-      EUR: { symbol: "€", rate: 0.92 },
-      GBP: { symbol: "£", rate: 0.79 },
-      CAD: { symbol: "CA$", rate: 1.38 },
-      AUD: { symbol: "A$", rate: 1.53 }
-    };
-
-    const CACHE_KEYS = {
-      season: "pe_swgoh_season",
-      currency: "pe_swgoh_currency",
-      allyCode: "pe_swgoh_ally",
-      rosterPrefix: "pe_swgoh_roster_"
-    };
-
+    const CURRENCY_RATES = { USD: { symbol: "$", rate: 1.0 }, EUR: { symbol: "€", rate: 0.92 }, GBP: { symbol: "£", rate: 0.79 }, CAD: { symbol: "CA$", rate: 1.38 }, AUD: { symbol: "A$", rate: 1.53 } };
+    const CACHE_KEYS = { season: "pe_swgoh_season", currency: "pe_swgoh_currency", allyCode: "pe_swgoh_ally", rosterPrefix: "pe_swgoh_roster_" };
     const ROSTER_CACHE_TTL_MS = 15 * 60 * 1000;
 
     const ALIAS_TO_BASE_ID = {
-      ARCTROOPER: "ARCTROOPER501ST",
-      ARC_TROOPER: "ARCTROOPER501ST",
-      BTLBYWING: "YWINGCLONEWARS",
-      BTLBYWINGSTARFIGHTER: "YWINGCLONEWARS",
-      BTL_B_YWING: "YWINGCLONEWARS",
-      BATCHER: "BATCHERS3",
-      OMEGAFUGITIVE: "OMEGAS3",
-      HUNTERMERCENARY: "HUNTERS3",
-      WRECKERMERCENARY: "WRECKERS3",
-      CROSSHAIRSCARRED: "CROSSHAIRS3"
+      ARCTROOPER: "ARCTROOPER501ST", ARC_TROOPER: "ARCTROOPER501ST",
+      BTLBYWING: "YWINGCLONEWARS", BTLBYWINGSTARFIGHTER: "YWINGCLONEWARS", BTL_B_YWING: "YWINGCLONEWARS",
+      BATCHER: "BATCHERS3", OMEGAFUGITIVE: "OMEGAS3", HUNTERMERCENARY: "HUNTERS3", WRECKERMERCENARY: "WRECKERS3", CROSSHAIRSCARRED: "CROSSHAIRS3"
     };
 
     const state = {
       season: localStorage.getItem(CACHE_KEYS.season) || "rogue_one",
       currency: localStorage.getItem(CACHE_KEYS.currency) || detectCurrency(),
       layout: "auto",
+      filterText: "",
       roster: null,
       activeBundles: [],
-      packsUpdatedAt: null,
       guildRosters: null,
       unitCatalog: new Map(),
       unitTypes: new Map(),
-      slugToBaseId: new Map(),
       openCards: new Set()
     };
 
     function escapeHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
+      return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
     }
 
     function safeUrl(url) {
       try {
         const u = new URL(url, "https://swgoh.gg");
         return u.protocol === "https:" || u.protocol === "http:" ? u.href : "https://swgoh.gg/packs/";
-      } catch (_) {
-        return "https://swgoh.gg/packs/";
-      }
+      } catch (_) { return "https://swgoh.gg/packs/"; }
     }
 
-    function normName(str) {
-      return String(str || "").toLowerCase().replace(/[^a-z0-9]/g, "");
-    }
+    function normName(str) { return String(str || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
 
     function applySeason(seasonKey) {
       const cfg = SEASONS[seasonKey] || SEASONS.rogue_one;
@@ -553,12 +223,7 @@
       root.style.setProperty("--bg-card-alt", cfg.bgCardAlt);
       root.style.setProperty("--border-subtle", cfg.borderSubtle);
       root.style.setProperty("--border-strong", cfg.borderStrong);
-
-      document.body.style.background = `
-        radial-gradient(circle at 80% -10%, ${cfg.glowA}, transparent 45%),
-        radial-gradient(circle at 15% 0%, ${cfg.glowB}, transparent 45%),
-        ${cfg.bgVoid}
-      `;
+      document.body.style.background = `radial-gradient(circle at 80% -10%, ${cfg.glowA}, transparent 45%), radial-gradient(circle at 15% 0%, ${cfg.glowB}, transparent 45%), ${cfg.bgVoid}`;
       document.getElementById("seasonBadge").textContent = cfg.label;
     }
 
@@ -584,56 +249,31 @@
       return digits.length === 9 ? digits : null;
     }
 
-    function normalizeRelic(relicTier) {
-      if (typeof relicTier !== "number" || relicTier <= 2) return 0;
-      return relicTier - 2;
-    }
-
-    function isCloudflareChallenge(text) {
-      if (!text) return true;
-      return /Just a moment\.\.\.|cf-browser-verification|Attention Required!\s*\|\s*Cloudflare/i.test(text);
-    }
+    function normalizeRelic(relicTier) { return typeof relicTier !== "number" || relicTier <= 2 ? 0 : relicTier - 2; }
+    function isCloudflareChallenge(text) { return !text || /Just a moment\.\.\.|cf-browser-verification|Attention Required!/i.test(text); }
 
     async function tryFetchLocalRepoJson(relativePath) {
       try {
         const res = await fetch(relativePath, { cache: "no-store" });
-        if (!res.ok) return null;
-        return await res.json();
-      } catch (_) {
-        return null;
-      }
+        return res.ok ? await res.json() : null;
+      } catch (_) { return null; }
     }
 
     async function fetchTextWithTimeout(url, timeoutMs = 12000) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
-        const res = await fetch(url, {
-          signal: controller.signal,
-          headers: { Accept: "application/json,text/html,*/*" }
-        });
+        const res = await fetch(url, { signal: controller.signal, headers: { Accept: "application/json,*/*" } });
         if (!res.ok) return null;
         const text = await res.text();
-        if (!text || isCloudflareChallenge(text)) return null;
-        return text;
-      } catch (_) {
-        return null;
-      } finally {
-        clearTimeout(timer);
-      }
+        return text && !isCloudflareChallenge(text) ? text : null;
+      } catch (_) { return null; } finally { clearTimeout(timer); }
     }
 
     async function fetchTextWithRelay(url) {
       const candidates = [];
-      if (DEDICATED_PROXY_URL) {
-        candidates.push(`${DEDICATED_PROXY_URL}${encodeURIComponent(url)}`);
-      }
-      candidates.push(
-        url,
-        `https://corsproxy.io/?url=${encodeURIComponent(url)}`,
-        `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
-        `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(url)}`
-      );
+      if (DEDICATED_PROXY_URL) candidates.push(`${DEDICATED_PROXY_URL}${encodeURIComponent(url)}`);
+      candidates.push(url, `https://corsproxy.io/?url=${encodeURIComponent(url)}`, `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`);
       for (const target of candidates) {
         const text = await fetchTextWithTimeout(target);
         if (text) return text;
@@ -648,10 +288,6 @@
         if (!id) continue;
         if (u.name) state.unitCatalog.set(id, u.name);
         if (u.combat_type) state.unitTypes.set(id, u.combat_type);
-        if (u.url) {
-          const m = String(u.url).match(/\/(?:characters|ships)\/([^/?#]+)/i);
-          if (m) state.slugToBaseId.set(m[1].toLowerCase(), id);
-        }
       }
     }
 
@@ -661,34 +297,23 @@
         tryFetchLocalRepoJson("./data/packs.json"),
         tryFetchLocalRepoJson("./data/guild_rosters.json")
       ]);
-
-      if (unitsData) {
-        const list = Array.isArray(unitsData) ? unitsData : unitsData.units;
-        ingestUnitList(list);
-      }
-
-      if (guildData && typeof guildData === "object") {
-        state.guildRosters = guildData.rosters || guildData;
-      }
+      if (unitsData) ingestUnitList(Array.isArray(unitsData) ? unitsData : unitsData.units);
+      if (guildData && typeof guildData === "object") state.guildRosters = guildData.rosters || guildData;
 
       if (packsData) {
         const list = Array.isArray(packsData) ? packsData : packsData.packs;
         const updatedAt = !Array.isArray(packsData) ? packsData.updatedAt : null;
         if (Array.isArray(list) && list.length > 0) {
           state.activeBundles = list;
-          state.packsUpdatedAt = updatedAt;
-          const timeLabel = updatedAt
-            ? ` (updated ${new Date(updatedAt).toLocaleString()})`
-            : "";
+          const timeLabel = updatedAt ? ` (updated ${new Date(updatedAt).toLocaleString()})` : "";
+          const guildCount = state.guildRosters ? Object.keys(state.guildRosters).length : 0;
           document.getElementById("packFeedStatus").textContent =
-            `Active packs loaded: ${list.length}${timeLabel}`;
+            `Bundles: ${list.length} | Guild rosters: ${guildCount}${timeLabel}`;
           renderResults();
           return;
         }
       }
-
-      document.getElementById("packFeedStatus").textContent =
-        "Repo pack cache not found yet — run the GitHub Action 'Sync SWGOH Data'.";
+      document.getElementById("packFeedStatus").textContent = "Repo cache not found — run Sync SWGOH Data.";
       renderResults();
     }
 
@@ -703,13 +328,10 @@
         const d = entry.data || entry;
         const baseId = (d.base_id || d.baseId || d.defId || "").toUpperCase();
         if (!baseId) continue;
-
         const unitName = d.name || state.unitCatalog.get(baseId) || baseId;
         const isShip = d.combat_type === 2 || state.unitTypes.get(baseId) === 2;
         const record = {
-          baseId,
-          name: unitName,
-          isShip,
+          baseId, name: unitName, isShip,
           stars: d.rarity || d.stars || 0,
           gear: d.gear_level || d.gear || 1,
           relic: typeof d.relic === "number" ? d.relic : normalizeRelic(d.relic_tier)
@@ -729,14 +351,10 @@
     }
 
     async function fetchRoster(allyCode) {
-      // 1. Zero-limit check: repo-synced guild rosters (./data/guild_rosters.json)
       if (state.guildRosters && state.guildRosters[allyCode]) {
-        const cachedGuildEntry = state.guildRosters[allyCode];
-        const parsed = parseRosterPayload(cachedGuildEntry, allyCode);
+        const parsed = parseRosterPayload(state.guildRosters[allyCode], allyCode);
         if (parsed) return { roster: parsed, source: "guild cache" };
       }
-
-      // 2. Browser cache (15 min TTL)
       try {
         const cached = JSON.parse(localStorage.getItem(`${CACHE_KEYS.rosterPrefix}${allyCode}`) || "null");
         if (cached && Date.now() - cached.ts < ROSTER_CACHE_TTL_MS) {
@@ -745,35 +363,21 @@
         }
       } catch (_) {}
 
-      // 3. Live player endpoint (via dedicated worker or fallback relays)
       const raw = await fetchTextWithRelay(`https://swgoh.gg/api/player/${allyCode}/`);
       if (!raw) return null;
-
       try {
         const payload = JSON.parse(raw);
         const parsed = parseRosterPayload(payload, allyCode);
         if (!parsed) return null;
-        try {
-          localStorage.setItem(
-            `${CACHE_KEYS.rosterPrefix}${allyCode}`,
-            JSON.stringify({ ts: Date.now(), payload })
-          );
-        } catch (_) {}
+        try { localStorage.setItem(`${CACHE_KEYS.rosterPrefix}${allyCode}`, JSON.stringify({ ts: Date.now(), payload })); } catch (_) {}
         return { roster: parsed, source: "live swgoh.gg" };
-      } catch (_) {
-        return null;
-      }
+      } catch (_) { return null; }
     }
 
     function findRosterUnit(roster, packUnit) {
       const rawId = String(packUnit.baseId || "").toUpperCase();
       const aliasedId = ALIAS_TO_BASE_ID[rawId] || rawId;
-      return (
-        roster.units.get(rawId) ||
-        roster.units.get(aliasedId) ||
-        roster.unitsByName.get(normName(packUnit.name)) ||
-        null
-      );
+      return roster.units.get(rawId) || roster.units.get(aliasedId) || roster.unitsByName.get(normName(packUnit.name)) || null;
     }
 
     function evaluateBundle(bundle, roster) {
@@ -789,75 +393,35 @@
         if (!current) {
           upgradedCount += 1;
           const targetStars = isShip ? (u.targetStars || 7) : u.targetStars;
-          const gain = targetStars ? targetStars : (u.targetRelic || 5) + 5;
-          totalGain += gain;
-          return {
-            name: displayName,
-            currentLabel: "Locked",
-            targetLabel: targetStars ? `${targetStars}★` : `Relic ${u.targetRelic || 5}`,
-            upgraded: true,
-            note: `Unlock → ${targetStars ? `${targetStars}★` : `R${u.targetRelic || 5}`}`
-          };
+          totalGain += targetStars ? targetStars : (u.targetRelic || 5) + 5;
+          return { name: displayName, currentLabel: "Locked", targetLabel: targetStars ? `${targetStars}★` : `Relic ${u.targetRelic || 5}`, upgraded: true, note: `Unlock → ${targetStars ? `${targetStars}★` : `R${u.targetRelic || 5}`}` };
         }
-
         if (isShip || u.targetStars) {
           const targetStars = u.targetStars || 7;
           const improved = current.stars < targetStars;
-          if (improved) {
-            upgradedCount += 1;
-            totalGain += targetStars - current.stars;
-          }
-          return {
-            name: displayName,
-            currentLabel: `${current.stars}★`,
-            targetLabel: `${targetStars}★`,
-            upgraded: improved,
-            note: improved ? `${current.stars}★ → ${targetStars}★` : `Already ${current.stars}★`
-          };
+          if (improved) { upgradedCount += 1; totalGain += targetStars - current.stars; }
+          return { name: displayName, currentLabel: `${current.stars}★`, targetLabel: `${targetStars}★`, upgraded: improved, note: improved ? `${current.stars}★ → ${targetStars}★` : `Already ${current.stars}★` };
         }
-
         const currentRelic = current.relic || 0;
         const targetRelic = u.targetRelic || 5;
         const improved = currentRelic < targetRelic;
-        if (improved) {
-          upgradedCount += 1;
-          totalGain += Math.max(1, targetRelic - currentRelic);
-        }
-        return {
-          name: displayName,
-          currentLabel: currentRelic > 0 ? `Relic ${currentRelic}` : `Gear ${current.gear}`,
-          targetLabel: `Relic ${targetRelic}`,
-          upgraded: improved,
-          note: improved
-            ? `${currentRelic > 0 ? `R${currentRelic}` : `G${current.gear}`} → R${targetRelic}`
-            : `Already R${currentRelic}`
-        };
+        if (improved) { upgradedCount += 1; totalGain += Math.max(1, targetRelic - currentRelic); }
+        return { name: displayName, currentLabel: currentRelic > 0 ? `Relic ${currentRelic}` : `Gear ${current.gear}`, targetLabel: `Relic ${targetRelic}`, upgraded: improved, note: improved ? `${currentRelic > 0 ? `R${currentRelic}` : `G${current.gear}`} → R${targetRelic}` : `Already R${currentRelic}` };
       });
 
-      const costPerUpgrade = upgradedCount > 0 ? bundle.priceUsd / upgradedCount : Infinity;
-      let verdict = "no";
-      let verdictText = "DO NOT PURCHASE — NO UPGRADES";
+      const hasPrice = typeof bundle.priceUsd === "number" && bundle.priceUsd > 0;
+      const costPerUpgrade = upgradedCount > 0 && hasPrice ? bundle.priceUsd / upgradedCount : Infinity;
+      const upgradePct = bundle.units.length > 0 ? upgradedCount / bundle.units.length : 0;
 
+      let verdict = "no", verdictText = "DO NOT PURCHASE — NO UPGRADES";
       if (upgradedCount > 0) {
-        const ratio = upgradedCount / bundle.units.length;
-        if (ratio >= 0.5 || costPerUpgrade <= 5) {
-          verdict = "yes";
-          verdictText = "YES — STRONG VALUE";
+        if (upgradePct >= 0.5 || (hasPrice && costPerUpgrade <= 5)) {
+          verdict = "yes"; verdictText = "YES — STRONG VALUE";
         } else {
-          verdict = "maybe";
-          verdictText = "MAYBE — SITUATIONAL VALUE";
+          verdict = "maybe"; verdictText = "MAYBE — SITUATIONAL VALUE";
         }
       }
-
-      return {
-        ...bundle,
-        upgradedCount,
-        totalGain,
-        costPerUpgrade,
-        verdict,
-        verdictText,
-        details
-      };
+      return { ...bundle, hasPrice, upgradePct, upgradedCount, totalGain, costPerUpgrade, verdict, verdictText, details };
     }
 
     function itemCount(bundleId) {
@@ -868,21 +432,18 @@
     function renderBundleCard(item, rankLabel) {
       const isOpen = state.openCards.has(item.id);
       const safeId = escapeHtml(item.id);
-      const unitRows = item.details
-        .map(
-          (u) => `
-          <div class="unit-row">
-            <span>${escapeHtml(u.name)} <span class="bundle-meta">(${escapeHtml(u.currentLabel)} vs ${escapeHtml(u.targetLabel)})</span></span>
-            <span class="${u.upgraded ? "unit-gain" : "unit-same"}">${escapeHtml(u.note)}</span>
-          </div>
-        `
-        )
-        .join("");
+      const unitRows = item.details.map((u) => `
+        <div class="unit-row">
+          <span>${escapeHtml(u.name)} <span class="bundle-meta">(${escapeHtml(u.currentLabel)} vs ${escapeHtml(u.targetLabel)})</span></span>
+          <span class="${u.upgraded ? "unit-gain" : "unit-same"}">${escapeHtml(u.note)}</span>
+        </div>
+      `).join("");
 
-      const perUpgradeBadge =
-        item.upgradedCount > 0
-          ? `<span class="price-per-upgrade">${escapeHtml(formatMoney(item.costPerUpgrade))} / upgrade</span>`
-          : `<span class="price-per-upgrade" style="opacity:0.65;">No upgrades</span>`;
+      const badgeRight = item.upgradedCount > 0
+        ? (item.hasPrice
+            ? `<span class="price-per-upgrade">${escapeHtml(formatMoney(item.costPerUpgrade))} / upgrade</span>`
+            : `<span class="price-per-upgrade">${Math.round(item.upgradePct * 100)}% upgrades</span>`)
+        : `<span class="price-per-upgrade" style="opacity:0.65;">No upgrades</span>`;
 
       return `
         <article class="bundle-card verdict-${escapeHtml(item.verdict)}">
@@ -893,36 +454,20 @@
               <div class="bundle-meta">${escapeHtml(item.summary)}</div>
             </div>
             <div class="badges-right">
-              ${perUpgradeBadge}
+              ${badgeRight}
               <span class="verdict-badge ${escapeHtml(item.verdict)}">${escapeHtml(item.verdictText)}</span>
             </div>
           </div>
-
           <div class="stats-strip">
-            <div class="stat-box">
-              <div class="stat-label">Pack Price</div>
-              <div class="stat-val">${escapeHtml(formatMoney(item.priceUsd))}</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-label">Upgrades</div>
-              <div class="stat-val">${item.upgradedCount} / ${item.units.length}</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-label">Total Gain</div>
-              <div class="stat-val">+${item.totalGain} tiers</div>
-            </div>
+            <div class="stat-box"><div class="stat-label">Pack Price</div><div class="stat-val">${item.hasPrice ? escapeHtml(formatMoney(item.priceUsd)) : "Check Store"}</div></div>
+            <div class="stat-box"><div class="stat-label">Upgrades</div><div class="stat-val">${item.upgradedCount} / ${item.units.length}</div></div>
+            <div class="stat-box"><div class="stat-label">Total Gain</div><div class="stat-val">+${item.totalGain} tiers</div></div>
           </div>
-
           <div class="card-actions">
-            <button type="button" data-toggle-units="${safeId}">
-              ${isOpen ? "Hide Units" : `Show Units (${item.units.length})`}
-            </button>
+            <button type="button" data-toggle-units="${safeId}">${isOpen ? "Hide Units" : `Show Units (${item.units.length})`}</button>
             <a href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">Open on swgoh.gg &rarr;</a>
           </div>
-
-          <div id="units-${safeId}" class="unit-list ${isOpen ? "open" : ""}">
-            ${unitRows}
-          </div>
+          <div id="units-${safeId}" class="unit-list ${isOpen ? "open" : ""}">${unitRows}</div>
         </article>
       `;
     }
@@ -930,99 +475,79 @@
     function renderResults() {
       const area = document.getElementById("resultsArea");
       const banner = document.getElementById("rosterBanner");
+      const filterBar = document.getElementById("filterBar");
 
       if (!state.roster) {
         banner.classList.remove("visible");
-        if (state.activeBundles.length > 0) {
-          area.innerHTML = `
-            <div class="empty-state">
-              Loaded <strong>${state.activeBundles.length}</strong> auto-synced active store pack${state.activeBundles.length === 1 ? "" : "s"}. Enter your 9-digit ally code above to rank upgrades for your roster.
-            </div>
-          `;
-        } else {
-          area.innerHTML = `
-            <div class="empty-state">
-              No synced pack data found yet. Run the <strong>Sync SWGOH Data</strong> workflow in GitHub Actions to generate <code>data/packs.json</code>.
-            </div>
-          `;
-        }
+        filterBar.style.display = "none";
+        area.innerHTML = state.activeBundles.length > 0
+          ? `<div class="empty-state">Loaded <strong>${state.activeBundles.length}</strong> auto-synced Lightspeed &amp; Galactic bundles. Enter your 9-digit ally code above to check upgrades for your roster.</div>`
+          : `<div class="empty-state">No synced pack data found yet. Run <strong>Sync SWGOH Data</strong> in GitHub Actions.</div>`;
         return;
       }
 
       banner.classList.add("visible");
+      filterBar.style.display = "flex";
       document.getElementById("rosterName").textContent = state.roster.playerName;
       document.getElementById("rosterMeta").textContent = `Ally Code: ${state.roster.allyCode} • GP: ${state.roster.gp}`;
       document.getElementById("swgohProfileLink").href = `https://swgoh.gg/p/${state.roster.allyCode}/`;
 
-      const evaluated = state.activeBundles.map((b) => evaluateBundle(b, state.roster));
+      const q = state.filterText.trim().toLowerCase();
+      const filteredBundles = q
+        ? state.activeBundles.filter((b) =>
+            b.name.toLowerCase().includes(q) ||
+            b.summary.toLowerCase().includes(q) ||
+            b.units.some((u) => (u.name || "").toLowerCase().includes(q))
+          )
+        : state.activeBundles;
 
-      const upgradeable = evaluated
-        .filter((e) => e.upgradedCount > 0)
-        .sort((a, b) => {
-          if (a.costPerUpgrade !== b.costPerUpgrade) return a.costPerUpgrade - b.costPerUpgrade;
-          if (b.upgradedCount !== a.upgradedCount) return b.upgradedCount - a.upgradedCount;
-          return b.totalGain - a.totalGain;
-        });
-
+      const evaluated = filteredBundles.map((b) => evaluateBundle(b, state.roster));
+      const upgradeable = evaluated.filter((e) => e.upgradedCount > 0).sort((a, b) => {
+        if (a.hasPrice && b.hasPrice && a.costPerUpgrade !== b.costPerUpgrade) return a.costPerUpgrade - b.costPerUpgrade;
+        if (a.hasPrice !== b.hasPrice) return a.hasPrice ? -1 : 1;
+        if (b.upgradedCount !== a.upgradedCount) return b.upgradedCount - a.upgradedCount;
+        return b.totalGain - a.totalGain;
+      });
       const noUpgrades = evaluated.filter((e) => e.upgradedCount === 0);
       const gridClass = state.layout === "desktop" ? "cards-grid desktop-cols" : "cards-grid";
 
       let html = `
         <div class="section-heading">
           <h2>Best Upgrades For Your Roster</h2>
-          <span>Ordered cheapest cost per upgrade first (${upgradeable.length} pack${upgradeable.length === 1 ? "" : "s"})</span>
+          <span>${upgradeable.length} bundle${upgradeable.length === 1 ? "" : "s"} with upgrades</span>
         </div>
       `;
-
-      if (upgradeable.length === 0) {
-        html += `<div class="empty-state">None of the active packs provide upgrades for this roster.</div>`;
-      } else {
-        html += `<div class="${gridClass}">`;
-        upgradeable.forEach((item, idx) => {
-          html += renderBundleCard(item, `#${idx + 1} Best Upgrade`);
-        });
-        html += `</div>`;
-      }
+      html += upgradeable.length === 0
+        ? `<div class="empty-state">No matching bundles provide upgrades for this roster.</div>`
+        : `<div class="${gridClass}">${upgradeable.map((item, idx) => renderBundleCard(item, `#${idx + 1} Best Upgrade`)).join("")}</div>`;
 
       html += `
         <div class="section-heading">
           <h2>Do Not Purchase &mdash; No Upgrades</h2>
-          <span>0 unit upgrades for this roster (${noUpgrades.length} pack${noUpgrades.length === 1 ? "" : "s"})</span>
+          <span>0 unit upgrades (${noUpgrades.length} bundle${noUpgrades.length === 1 ? "" : "s"})</span>
         </div>
       `;
-
-      if (noUpgrades.length === 0) {
-        html += `<div class="empty-state">Every active pack provides at least one upgrade for this roster.</div>`;
-      } else {
-        html += `<div class="${gridClass}">`;
-        noUpgrades.forEach((item) => {
-          html += renderBundleCard(item, "No Upgrades");
-        });
-        html += `</div>`;
-      }
+      html += noUpgrades.length === 0
+        ? `<div class="empty-state">Every matching bundle provides at least one upgrade for this roster.</div>`
+        : `<div class="${gridClass}">${noUpgrades.map((item) => renderBundleCard(item, "No Upgrades")).join("")}</div>`;
 
       area.innerHTML = html;
-
       area.querySelectorAll("[data-toggle-units]").forEach((btn) => {
         btn.addEventListener("click", () => {
           const id = btn.getAttribute("data-toggle-units");
           const list = document.getElementById(`units-${id}`);
           if (!list) return;
           const isOpen = list.classList.toggle("open");
-          if (isOpen) state.openCards.add(id);
-          else state.openCards.delete(id);
+          if (isOpen) state.openCards.add(id); else state.openCards.delete(id);
           btn.textContent = isOpen ? "Hide Units" : `Show Units (${itemCount(id)})`;
         });
       });
     }
 
-    // Init UI controls
     const seasonSelect = document.getElementById("seasonSelect");
     Object.entries(SEASONS).forEach(([key, val]) => {
       const opt = document.createElement("option");
-      opt.value = key;
-      opt.textContent = val.label;
-      seasonSelect.appendChild(opt);
+      opt.value = key; opt.textContent = val.label; seasonSelect.appendChild(opt);
     });
     seasonSelect.value = state.season;
     seasonSelect.addEventListener("change", (e) => applySeason(e.target.value));
@@ -1030,16 +555,15 @@
 
     document.getElementById("currencySelect").value = state.currency;
     document.getElementById("currencySelect").addEventListener("change", (e) => {
-      state.currency = e.target.value;
-      localStorage.setItem(CACHE_KEYS.currency, state.currency);
-      renderResults();
+      state.currency = e.target.value; localStorage.setItem(CACHE_KEYS.currency, state.currency); renderResults();
     });
-
     document.getElementById("layoutSelect").addEventListener("change", (e) => {
       state.layout = e.target.value;
-      document.querySelector(".container").style.maxWidth =
-        state.layout === "mobile" ? "480px" : "1120px";
+      document.querySelector(".container").style.maxWidth = state.layout === "mobile" ? "480px" : "1120px";
       renderResults();
+    });
+    document.getElementById("packFilterInput").addEventListener("input", (e) => {
+      state.filterText = e.target.value; renderResults();
     });
 
     const savedAlly = localStorage.getItem(CACHE_KEYS.allyCode);
@@ -1052,40 +576,32 @@
       const code = parseAllyCode(raw);
 
       if (!code) {
-        state.roster = null;
-        renderResults();
+        state.roster = null; renderResults();
         status.className = "status-line error";
         status.textContent = "Please enter a valid 9-digit ally code or swgoh.gg profile URL.";
         return;
       }
 
       localStorage.setItem(CACHE_KEYS.allyCode, code);
-      btn.disabled = true;
-      status.className = "status-line";
-      status.textContent = `Loading roster for ${code}...`;
-
+      btn.disabled = true; status.className = "status-line"; status.textContent = `Loading roster for ${code}...`;
       const result = await fetchRoster(code);
       btn.disabled = false;
 
       if (!result) {
-        state.roster = null;
-        renderResults();
+        state.roster = null; renderResults();
         status.className = "status-line error";
-        status.textContent = `Could not retrieve live roster for ${code}. (Tip: Set SWGOH_GUILD_ID in GitHub repo variables to pre-sync guild rosters.)`;
+        status.textContent = `Could not retrieve live roster for ${code}.`;
         return;
       }
 
       state.roster = result.roster;
       status.className = "status-line ok";
-      status.textContent = `Evaluated ${state.activeBundles.length} active packs for ${result.roster.playerName} (${result.roster.allyCode}) via ${result.source}.`;
+      status.textContent = `Evaluated ${state.activeBundles.length} bundles for ${result.roster.playerName} (${result.roster.allyCode}) via ${result.source}.`;
       renderResults();
     }
 
     document.getElementById("scanBtn").addEventListener("click", handleScan);
-    document.getElementById("allyInput").addEventListener("keydown", (e) => {
-      if (e.key === "Enter") handleScan();
-    });
-
+    document.getElementById("allyInput").addEventListener("keydown", (e) => { if (e.key === "Enter") handleScan(); });
     loadRepoSyncData();
   </script>
 </body>
