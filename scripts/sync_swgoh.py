@@ -15,7 +15,14 @@ PACKS_FILE = DATA_DIR / "packs.json"
 UNITS_FILE = DATA_DIR / "units.json"
 GUILD_ROSTERS_FILE = DATA_DIR / "guild_rosters.json"
 
-CF_MARKERS = ("Just a moment...", "cf-browser-verification", "Attention Required!")
+CF_MARKERS = (
+    "Just a moment...",
+    "cf-browser-verification",
+    "Attention Required!",
+    "Verify you are human",
+    "Sorry, you have been blocked",
+    "Enable JavaScript and cookies",
+)
 
 ALIAS_TO_BASE_ID = {
     "ARCTROOPER": "ARCTROOPER501ST",
@@ -48,11 +55,13 @@ class Fetcher:
     def get(self, url: str, expect_json: bool = False) -> str | None:
         try:
             resp = self.session.get(url, timeout=20)
-            if resp.status_code == 200 and not is_blocked(resp.text):
+            blocked = is_blocked(resp.text)
+            print(f"[cffi] {resp.status_code} blocked={blocked} len={len(resp.text or '')} -> {url}")
+            if resp.status_code == 200 and not blocked:
                 if not expect_json or resp.text.lstrip().startswith(("{", "[")):
                     return resp.text
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"[cffi] error for {url}: {exc}")
         return self._get_via_playwright(url, expect_json=expect_json)
 
     def _ensure_browser(self) -> None:
@@ -87,38 +96,47 @@ class Fetcher:
             if not self._cf_warmed:
                 self._page.goto("https://swgoh.gg/packs/", wait_until="domcontentloaded", timeout=30000)
                 self._cf_warmed = self._wait_clear_cf()
+                print(f"[pw] warmup cf_warmed={self._cf_warmed} title='{self._page.title()}'")
 
             if self._cf_warmed and url.startswith("https://swgoh.gg/"):
                 fetched = self._page.evaluate(
                     """async (target) => {
                         try {
                             const r = await fetch(target, { credentials: "include" });
-                            if (!r.ok) return null;
-                            return await r.text();
-                        } catch (_) {
-                            return null;
+                            if (!r.ok) return { status: r.status, text: null };
+                            return { status: r.status, text: await r.text() };
+                        } catch (e) {
+                            return { status: 0, text: null };
                         }
                     }""",
                     url,
                 )
-                if fetched and not is_blocked(fetched):
-                    if not expect_json or fetched.lstrip().startswith(("{", "[")):
-                        return fetched
+                text = fetched.get("text") if isinstance(fetched, dict) else None
+                status = fetched.get("status") if isinstance(fetched, dict) else None
+                if text and not is_blocked(text):
+                    if not expect_json or text.lstrip().startswith(("{", "[")):
+                        return text
+                else:
+                    print(f"[pw] in-page fetch status={status} blocked={is_blocked(text)} -> {url}")
 
             self._page.goto(url, wait_until="domcontentloaded", timeout=30000)
             if not self._wait_clear_cf():
+                print(f"[pw] CF blocked title='{self._page.title()}' -> {url}")
                 return None
 
             if expect_json:
                 raw_text = self._page.inner_text("body")
                 if raw_text and raw_text.lstrip().startswith(("{", "[")):
                     return raw_text
+                print(f"[pw] non-JSON body len={len(raw_text or '')} -> {url}")
                 return None
 
+            self._page.wait_for_timeout(1500)
             content = self._page.content()
+            print(f"[pw] ok title='{self._page.title()}' len={len(content)} -> {url}")
             return content if not is_blocked(content) else None
         except Exception as exc:
-            print(f"[fetch] Playwright error for {url}: {exc}")
+            print(f"[pw] error for {url}: {exc}")
             return None
 
     def close(self) -> None:
@@ -253,7 +271,14 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
     root = soup.select_one("main") or soup
     discovered: dict[str, dict] = {}
 
-    for a in root.select('a[href*="/packs/"]'):
+    pack_anchors = root.select('a[href*="/packs/"]')
+    if not pack_anchors:
+        all_anchors = soup.select("a[href]")
+        sample_hrefs = [a.get("href") for a in all_anchors[:10]]
+        title_txt = soup.title.get_text(strip=True) if soup.title else "N/A"
+        print(f"[packs] 0 pack anchors found. title='{title_txt}', total_links={len(all_anchors)}, sample={sample_hrefs}")
+
+    for a in pack_anchors:
         href = a.get("href") or ""
         m = re.search(r"/packs/([a-z0-9_-]+)/?", href, re.I)
         if not m:
@@ -286,7 +311,6 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
                 "units": [],
             }
 
-    # Prioritize packs with visible $ price or lightspeed/bundle naming
     candidates = sorted(
         discovered.values(),
         key=lambda p: (
