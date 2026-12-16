@@ -32,15 +32,16 @@ jobs:
       - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install curl_cffi beautifulsoup4 playwright swgoh_comlink brotli
-          playwright install chromium
-          playwright install-deps chromium
+          pip install curl_cffi beautifulsoup4 patchright swgoh_comlink brotli
+          patchright install chromium
+          patchright install-deps chromium
+          which xvfb-run || (sudo apt-get update && sudo apt-get install -y xvfb)
 
       - name: Run SWGOH sync
         env:
           SWGOH_GUILD_ID: ${{ vars.SWGOH_GUILD_ID }}
           COMLINK_URL: http://localhost:3000
-        run: python scripts/sync_swgoh.py
+        run: xvfb-run -a python scripts/sync_swgoh.py
 
       - name: Commit updated data
         run: |
