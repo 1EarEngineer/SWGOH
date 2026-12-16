@@ -43,40 +43,83 @@ class Fetcher:
         self._pw = None
         self._browser = None
         self._page = None
+        self._cf_warmed = False
 
-    def get(self, url: str) -> str | None:
+    def get(self, url: str, expect_json: bool = False) -> str | None:
         try:
             resp = self.session.get(url, timeout=20)
             if resp.status_code == 200 and not is_blocked(resp.text):
-                return resp.text
+                if not expect_json or resp.text.lstrip().startswith(("{", "[")):
+                    return resp.text
         except Exception:
             pass
-        return self._get_via_playwright(url)
+        return self._get_via_playwright(url, expect_json=expect_json)
 
-    def _get_via_playwright(self, url: str) -> str | None:
+    def _ensure_browser(self) -> None:
+        if self._page is not None:
+            return
+        from playwright.sync_api import sync_playwright
+
+        self._pw = sync_playwright().start()
+        self._browser = self._pw.chromium.launch(headless=True)
+        context = self._browser.new_context(
+            user_agent=(
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0.0.0 Safari/537.36"
+            )
+        )
+        self._page = context.new_page()
+
+    def _wait_clear_cf(self, max_wait_s: float = 15.0) -> bool:
+        deadline = time.time() + max_wait_s
+        while time.time() < deadline:
+            html = self._page.content()
+            if not is_blocked(html):
+                return True
+            self._page.wait_for_timeout(600)
+        return not is_blocked(self._page.content())
+
+    def _get_via_playwright(self, url: str, expect_json: bool = False) -> str | None:
         try:
-            if self._page is None:
-                from playwright.sync_api import sync_playwright
+            self._ensure_browser()
 
-                self._pw = sync_playwright().start()
-                self._browser = self._pw.chromium.launch(headless=True)
-                context = self._browser.new_context(
-                    user_agent=(
-                        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                        "AppleWebKit/537.36 (KHTML, like Gecko) "
-                        "Chrome/131.0.0.0 Safari/537.36"
-                    )
+            if not self._cf_warmed:
+                self._page.goto("https://swgoh.gg/packs/", wait_until="domcontentloaded", timeout=30000)
+                self._cf_warmed = self._wait_clear_cf()
+
+            if self._cf_warmed and url.startswith("https://swgoh.gg/"):
+                fetched = self._page.evaluate(
+                    """async (target) => {
+                        try {
+                            const r = await fetch(target, { credentials: "include" });
+                            if (!r.ok) return null;
+                            return await r.text();
+                        } catch (_) {
+                            return null;
+                        }
+                    }""",
+                    url,
                 )
-                self._page = context.new_page()
+                if fetched and not is_blocked(fetched):
+                    if not expect_json or fetched.lstrip().startswith(("{", "[")):
+                        return fetched
 
             self._page.goto(url, wait_until="domcontentloaded", timeout=30000)
-            self._page.wait_for_timeout(3500)
+            if not self._wait_clear_cf():
+                return None
+
+            if expect_json:
+                raw_text = self._page.inner_text("body")
+                if raw_text and raw_text.lstrip().startswith(("{", "[")):
+                    return raw_text
+                return None
+
             content = self._page.content()
-            if not is_blocked(content):
-                return content
-        except Exception:
-            pass
-        return None
+            return content if not is_blocked(content) else None
+        except Exception as exc:
+            print(f"[fetch] Playwright error for {url}: {exc}")
+            return None
 
     def close(self) -> None:
         if self._browser:
@@ -95,7 +138,7 @@ def parse_target(text: str, is_ship: bool = False) -> tuple[int | None, int | No
         stars = min(7, max(1, int(star_match.group(1)))) if star_match else 7
         return None, stars
 
-    relic_match = re.search(r"relic\s*(?:level\s*)?(\d+)", text, re.I) or re.search(r"\bR(\d+)\b", text)
+    relic_match = re.search(r"relic\s*(?:level|tier)?\s*(\d+)", text, re.I) or re.search(r"\bR(\d+)\b", text)
     if relic_match:
         return min(9, max(1, int(relic_match.group(1)))), None
     if star_match:
@@ -110,7 +153,7 @@ def sync_units(fetcher: Fetcher) -> tuple[dict[str, dict], dict[str, str]]:
         "https://swgoh.gg/api/characters/",
         "https://swgoh.gg/api/ships/",
     ):
-        text = fetcher.get(endpoint)
+        text = fetcher.get(endpoint, expect_json=True)
         if not text:
             continue
         try:
@@ -120,8 +163,8 @@ def sync_units(fetcher: Fetcher) -> tuple[dict[str, dict], dict[str, str]]:
                 raw_list.extend(items)
                 if endpoint.endswith("/units/"):
                     break
-        except Exception:
-            continue
+        except Exception as exc:
+            print(f"[units] JSON parse failed for {endpoint}: {exc}")
 
     if raw_list:
         minimal = []
@@ -142,10 +185,13 @@ def sync_units(fetcher: Fetcher) -> tuple[dict[str, dict], dict[str, str]]:
                 }
             )
         UNITS_FILE.write_text(json.dumps(minimal, indent=2), encoding="utf-8")
+        print(f"[units] Saved {len(minimal)} units to {UNITS_FILE}.")
     elif UNITS_FILE.exists():
         minimal = json.loads(UNITS_FILE.read_text(encoding="utf-8"))
+        print(f"[units] Using cached {len(minimal)} units from {UNITS_FILE}.")
     else:
         minimal = []
+        print("[units] Warning: 0 units fetched.")
 
     units_by_id: dict[str, dict] = {}
     slug_to_id: dict[str, str] = {}
@@ -177,16 +223,37 @@ def resolve_base_id(raw_slug: str, link_text: str, units_by_id: dict[str, dict],
     return norm_slug.upper()
 
 
+def find_pack_card_container(anchor):
+    best = anchor
+    for parent in anchor.parents:
+        if parent.name in ("body", "html", "main"):
+            break
+        pack_links = {
+            m.group(1).lower()
+            for x in parent.select('a[href*="/packs/"]')
+            if (m := re.search(r"/packs/([a-z0-9_-]+)/?", x.get("href") or "", re.I))
+            and m.group(1).lower() not in ("all", "lightspeed")
+        }
+        if len(pack_links) > 1:
+            break
+        best = parent
+        text = parent.get_text(" ", strip=True)
+        if re.search(r"\$\s*\d+", text) or re.search(r"\b(?:Ends|Starts)\s+in\b", text, re.I):
+            return parent
+    return best
+
+
 def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[str, str]) -> None:
     html = fetcher.get("https://swgoh.gg/packs/")
     if not html:
-        print("Warning: Could not fetch swgoh.gg/packs/; keeping existing packs.json.")
+        print("[packs] Warning: Could not fetch swgoh.gg/packs/.")
         return
 
     soup = BeautifulSoup(html, "html.parser")
+    root = soup.select_one("main") or soup
     discovered: dict[str, dict] = {}
 
-    for a in soup.select('a[href*="/packs/"]'):
+    for a in root.select('a[href*="/packs/"]'):
         href = a.get("href") or ""
         m = re.search(r"/packs/([a-z0-9_-]+)/?", href, re.I)
         if not m:
@@ -195,17 +262,14 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
         if slug in ("all", "lightspeed"):
             continue
 
-        container = a.find_parent(["article", "li", "tr", "div"]) or a
+        container = find_pack_card_container(a)
         full_text = " ".join(container.get_text(" ", strip=True).split())
+
         if re.search(r"\b(?:starts in|ended)\b", full_text, re.I):
             continue
 
         price_match = re.search(r"\$\s*(\d+(?:\.\d{1,2})?)", full_text)
-        if not price_match:
-            continue
-        price_usd = float(price_match.group(1))
-        if price_usd <= 0:
-            continue
+        price_usd = float(price_match.group(1)) if price_match else None
 
         heading = a.select_one("h2, h3, h4, .title, strong")
         raw_title = " ".join((heading or a).get_text(" ", strip=True).split())
@@ -222,20 +286,45 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
                 "units": [],
             }
 
+    # Prioritize packs with visible $ price or lightspeed/bundle naming
+    candidates = sorted(
+        discovered.values(),
+        key=lambda p: (
+            0 if p["priceUsd"] else 1,
+            0 if re.search(r"lightspeed|lsb|bundle", p["name"] + p["id"], re.I) else 1,
+        ),
+    )
+    print(f"[packs] Discovered {len(candidates)} candidate packs on /packs/.")
+
     valid_packs = []
-    for pack in list(discovered.values())[:24]:
-        time.sleep(0.6)
+    for pack in candidates[:40]:
+        time.sleep(0.25)
         detail_html = fetcher.get(pack["url"])
         if not detail_html:
             continue
 
         detail_soup = BeautifulSoup(detail_html, "html.parser")
-        page_text = " ".join(detail_soup.get_text(" ", strip=True).split())[:2500]
+        detail_main = detail_soup.select_one("main") or detail_soup
+        page_text = " ".join(detail_main.get_text(" ", strip=True).split())[:3500]
+
+        if re.search(r"\b(?:starts in|ended)\b", page_text[:600], re.I):
+            continue
+
+        if not pack["priceUsd"]:
+            pm = re.search(r"Price:\s*\$\s*(\d+(?:\.\d{1,2})?)", page_text, re.I) or re.search(
+                r"\$\s*(\d+(?:\.\d{1,2})?)", page_text[:800]
+            )
+            if pm:
+                pack["priceUsd"] = float(pm.group(1))
+
+        if not pack["priceUsd"] or pack["priceUsd"] <= 0:
+            continue
+
         page_relic, page_stars = parse_target(page_text, is_ship=False)
 
         units = []
         seen_ids = set()
-        for link in detail_soup.select('a[href*="/characters/"], a[href*="/ships/"]'):
+        for link in detail_main.select('a[href*="/characters/"], a[href*="/ships/"]'):
             u_href = link.get("href") or ""
             sm = re.search(r"/(characters|ships)/([^/?#]+)", u_href, re.I)
             if not sm:
@@ -284,14 +373,15 @@ def sync_packs(fetcher: Fetcher, units_by_id: dict[str, dict], slug_to_id: dict[
             "packs": valid_packs,
         }
         PACKS_FILE.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-        print(f"Synced {len(valid_packs)} active packs.")
+        print(f"[packs] Saved {len(valid_packs)} active packs to {PACKS_FILE}.")
     else:
-        print("Warning: Parsed 0 packs; keeping existing packs.json.")
+        print("[packs] Warning: Parsed 0 active packs with units.")
 
 
 def sync_guild_rosters(fetcher: Fetcher) -> None:
     guild_id = os.environ.get("SWGOH_GUILD_ID", "").strip()
     if not guild_id:
+        print("[guild] SWGOH_GUILD_ID not set; skipping guild roster sync.")
         return
 
     ally_codes: set[str] = set()
@@ -299,7 +389,7 @@ def sync_guild_rosters(fetcher: Fetcher) -> None:
         f"https://swgoh.gg/api/guild-profile/{guild_id}/",
         f"https://swgoh.gg/api/guild/{guild_id}/",
     ):
-        raw = fetcher.get(api_url)
+        raw = fetcher.get(api_url, expect_json=True)
         if not raw:
             continue
         try:
@@ -313,8 +403,8 @@ def sync_guild_rosters(fetcher: Fetcher) -> None:
                     ally_codes.add(str(code))
             if ally_codes:
                 break
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"[guild] JSON parse failed for {api_url}: {exc}")
 
     if not ally_codes:
         guild_html = fetcher.get(f"https://swgoh.gg/g/{guild_id}/")
@@ -322,13 +412,14 @@ def sync_guild_rosters(fetcher: Fetcher) -> None:
             ally_codes.update(re.findall(r"/p/(\d{9})/", guild_html))
 
     if not ally_codes:
-        print(f"Warning: Could not resolve members for guild {guild_id}.")
+        print(f"[guild] Warning: Could not resolve members for guild {guild_id}.")
         return
 
+    print(f"[guild] Found {len(ally_codes)} guild members; fetching rosters...")
     rosters: dict[str, dict] = {}
     for code in sorted(ally_codes):
-        time.sleep(0.5)
-        raw = fetcher.get(f"https://swgoh.gg/api/player/{code}/")
+        time.sleep(0.2)
+        raw = fetcher.get(f"https://swgoh.gg/api/player/{code}/", expect_json=True)
         if not raw:
             continue
         try:
@@ -363,7 +454,7 @@ def sync_guild_rosters(fetcher: Fetcher) -> None:
             json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "rosters": rosters}),
             encoding="utf-8",
         )
-        print(f"Synced {len(rosters)} guild rosters.")
+        print(f"[guild] Saved {len(rosters)} guild rosters to {GUILD_ROSTERS_FILE}.")
 
 
 def main() -> None:
