@@ -32,11 +32,12 @@ jobs:
       - name: Install dependencies
         run: |
           pip install --upgrade pip
-          pip install curl_cffi swgoh_comlink brotli
+          pip install curl_cffi beautifulsoup4 swgoh_comlink brotli
 
       - name: Run SWGOH sync
         env:
           SWGOH_GUILD_ID: ${{ vars.SWGOH_GUILD_ID }}
+          PACKS_PROXY_URL: ${{ secrets.PACKS_PROXY_URL }}
           COMLINK_URL: http://localhost:3000
         run: python scripts/sync_swgoh.py
 
@@ -48,6 +49,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: auto-sync SWGOH data & guild rosters"
+            git commit -m "chore: auto-sync SWGOH store packs & guild rosters"
             git push
           fi
