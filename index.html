@@ -148,9 +148,9 @@
 
     <div id="filterBar" class="filter-bar" style="display: none;">
       <input id="packFilterInput" type="text" placeholder="Filter bundles by name or unit (e.g. Bad Batch, Pirate, Vader, Kenobi)..." autocomplete="off" />
-      <select id="scopeSelect" aria-label="Bundle Filter">
-        <option value="priced">Current Store Packs ($)</option>
-        <option value="active_only">Limited-Time Active &amp; Upcoming ($)</option>
+    <select id="scopeSelect" aria-label="Bundle Filter">
+        <option value="active_only" selected>Limited-Time Active &amp; Upcoming ($)</option>
+        <option value="priced">Include New-Player / Permanent ($)</option>
         <option value="all">All 144 Historical Bundles</option>
       </select>
     </div>
@@ -192,7 +192,7 @@
     const state = {
       season: localStorage.getItem(CACHE_KEYS.season) || "rogue_one",
       currency: localStorage.getItem(CACHE_KEYS.currency) || detectCurrency(),
-      layout: "auto", scope: "priced", filterText: "",
+     layout: "auto", scope: "active_only", filterText: "",
       roster: null, activeBundles: [], guildRosters: null,
       unitCatalog: new Map(), unitTypes: new Map(), openCards: new Set()
     };
