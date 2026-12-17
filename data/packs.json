@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:14:43.605959+00:00",
+  "updatedAt": "2026-12-17T00:35:31.710686+00:00",
   "packs": [
     {
       "id": "pirate_king_lightspeed",
@@ -158,12 +158,12 @@
     },
     {
       "id": "kiadimundi_lightspeed_ii",
-      "name": "Kiadimundi Lightspeed II",
-      "priceUsd": null,
-      "status": "CATALOG",
+      "name": "Ki-Adi-Mundi Lightspeed II",
+      "priceUsd": 19.99,
+      "status": "UPCOMING",
       "discountTag": null,
       "summary": "1 unit up to Relic 8",
-      "url": "https://swgoh.gg/packs/",
+      "url": "https://swgoh.gg/packs/kiadimundi_lightspeed_ii_web_pc/",
       "units": [
         {
           "baseId": "KIADIMUNDI",
@@ -177,11 +177,11 @@
     {
       "id": "master_kenobi_lightspeed_iii",
       "name": "Master Kenobi Lightspeed III",
-      "priceUsd": 34.99,
-      "status": "ACTIVE",
+      "priceUsd": null,
+      "status": "CATALOG",
       "discountTag": null,
       "summary": "15 units up to Relic 8",
-      "url": "https://swgoh.gg/packs/master_kenobi_lightspeed_iii/",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MACEWINDU",
@@ -1014,12 +1014,12 @@
     },
     {
       "id": "jabbas_wrath_lightspeed",
-      "name": "Jabbas Wrath Lightspeed",
-      "priceUsd": null,
-      "status": "CATALOG",
+      "name": "Jabba's Wrath Lightspeed",
+      "priceUsd": 29.99,
+      "status": "UPCOMING",
       "discountTag": null,
       "summary": "14 units up to Relic 8",
-      "url": "https://swgoh.gg/packs/",
+      "url": "https://swgoh.gg/packs/jabbas_wrath_lightspeed/",
       "units": [
         {
           "baseId": "KRRSANTAN",
@@ -4541,94 +4541,6 @@
       ]
     },
     {
-      "id": "lord_of_the_sith_lightspeed",
-      "name": "Lord of the Sith Lightspeed",
-      "priceUsd": null,
-      "status": "CATALOG",
-      "discountTag": null,
-      "summary": "11 units up to Relic 7",
-      "url": "https://swgoh.gg/packs/",
-      "units": [
-        {
-          "baseId": "CT5555",
-          "name": "CT-5555 \"Fives\"",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "CT210408",
-          "name": "CT-21-0408 \"Echo\"",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "ARCTROOPER501ST",
-          "name": "ARC Trooper",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "CT7567",
-          "name": "CT-7567 \"Rex\"",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "TUSKENRAIDER",
-          "name": "Tusken Raider",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "EMBO",
-          "name": "Embo",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "COUNTDOOKU",
-          "name": "Count Dooku",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "ZAMWESELL",
-          "name": "Zam Wesell",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "GRANDMOFFTARKIN",
-          "name": "Grand Moff Tarkin",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "NUTEGUNRAY",
-          "name": "Nute Gunray",
-          "isShip": false,
-          "targetRelic": 7,
-          "targetStars": null
-        },
-        {
-          "baseId": "YWINGCLONEWARS",
-          "name": "BTL-B Y-wing Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        }
-      ]
-    },
-    {
       "id": "razor_crest_lightspeed",
       "name": "Razor Crest Lightspeed",
       "priceUsd": null,
@@ -6421,24 +6333,6 @@
       ]
     },
     {
-      "id": "ki_adi_mundi_lightspeed",
-      "name": "Ki Adi Mundi Lightspeed",
-      "priceUsd": null,
-      "status": "CATALOG",
-      "discountTag": null,
-      "summary": "1 unit up to Relic 5",
-      "url": "https://swgoh.gg/packs/",
-      "units": [
-        {
-          "baseId": "KIADIMUNDI",
-          "name": "Ki-Adi-Mundi",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        }
-      ]
-    },
-    {
       "id": "jedi_allies_lightspeed_bundle",
       "name": "Jedi Allies Lightspeed Bundle",
       "priceUsd": null,
@@ -6645,10 +6539,10 @@
     },
     {
       "id": "jedi_training_rey_lightspeed_bundle",
-      "name": "Rey (Jedi Training) Lightspeed",
-      "priceUsd": 9.99,
-      "status": "PERMANENT",
-      "discountTag": "New Player",
+      "name": "Jedi Training Rey Lightspeed Bundle",
+      "priceUsd": null,
+      "status": "CATALOG",
+      "discountTag": null,
       "summary": "4 units up to Relic 5",
       "url": "https://swgoh.gg/packs/",
       "units": [
