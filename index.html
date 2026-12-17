@@ -198,7 +198,7 @@
     };
 
     function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
-    function safeUrl(url) { try { const u = new URL(url, "https://swgoh.gg"); return u.protocol === "https:" || u.protocol === "http:" ? u.href : "https://swgoh.gg/packs/"; } catch (_) { return "https://swgoh.gg/packs/"; } }
+   function safeUrl(url) { try { const u = new URL(url, "https://swgoh.gg"); if (u.protocol !== "https:" && u.protocol !== "http:") return "https://swgoh.gg/packs/"; return u.pathname.startsWith("/packs/") ? u.origin + u.pathname.replace(/-/g, "_") + u.search + u.hash : u.href; } catch (_) { return "https://swgoh.gg/packs/"; } }
     function normName(str) { return String(str || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
 
     function applySeason(seasonKey) {
