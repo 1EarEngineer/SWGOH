@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:49:59.917772+00:00",
+  "updatedAt": "2026-12-17T00:14:43.605959+00:00",
   "packs": [
     {
       "id": "pirate_king_lightspeed",
@@ -7,8 +7,8 @@
       "priceUsd": 49.99,
       "status": "UPCOMING",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/pirate-king-lightspeed/",
+      "summary": "14 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/pirate_king_lightspeed/",
       "units": [
         {
           "baseId": "ITHANO",
@@ -112,12 +112,12 @@
     },
     {
       "id": "bad_batch_cavalry_lsb",
-      "name": "Bad Batch Cavalry Lsb",
+      "name": "Bad Batch Cavalry LSB",
       "priceUsd": 14.99,
       "status": "UPCOMING",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/bad-batch-cavalry-lsb/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/bad_batch_cavalry_lsb/",
       "units": [
         {
           "baseId": "BATCHERS3",
@@ -158,12 +158,12 @@
     },
     {
       "id": "kiadimundi_lightspeed_ii",
-      "name": "Kiadimundi Lightspeed Ii",
+      "name": "Kiadimundi Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/kiadimundi-lightspeed-ii/",
+      "summary": "1 unit up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "KIADIMUNDI",
@@ -176,12 +176,12 @@
     },
     {
       "id": "master_kenobi_lightspeed_iii",
-      "name": "Master Kenobi Lightspeed Iii",
+      "name": "Master Kenobi Lightspeed III",
       "priceUsd": 34.99,
       "status": "ACTIVE",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/master-kenobi-lightspeed-iii/",
+      "summary": "15 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/master_kenobi_lightspeed_iii/",
       "units": [
         {
           "baseId": "MACEWINDU",
@@ -296,8 +296,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/profundity-ultimate-lightspeed/",
+      "summary": "23 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ADMIRALRADDUS",
@@ -468,8 +468,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/luthen-rael-lightspeed-updated/",
+      "summary": "1 unit up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "LUTHENRAEL",
@@ -486,8 +486,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/rebel-fighter-lightspeed/",
+      "summary": "10 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SAWGERRERA",
@@ -567,8 +567,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/rogue-one-lightspeed/",
+      "summary": "7 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CASSIANANDOR",
@@ -627,8 +627,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/empire-army-lightspeed/",
+      "summary": "13 units up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "VEERS",
@@ -729,8 +729,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/dark-rey-lightspeed/",
+      "summary": "1 unit up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARKREY",
@@ -747,8 +747,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/dark-moff-gideon-lightspeed-updated/",
+      "summary": "1 unit up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MOFFGIDEONS3",
@@ -765,8 +765,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/executor-lightspeed/",
+      "summary": "15 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "VADER",
@@ -877,12 +877,12 @@
     },
     {
       "id": "leviathan_lightspeed_iii",
-      "name": "Leviathan Lightspeed Iii",
+      "name": "Leviathan Lightspeed III",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/leviathan-lightspeed-iii/",
+      "summary": "18 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SITHTROOPER",
@@ -1018,8 +1018,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jabbas-wrath-lightspeed/",
+      "summary": "14 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "KRRSANTAN",
@@ -1127,8 +1127,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/tano-legacy-lightspeed/",
+      "summary": "4 units up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "FULCRUMAHSOKA",
@@ -1166,8 +1166,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/grand-inquisitor-lightspeed-updated/",
+      "summary": "6 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SECONDSISTER",
@@ -1219,8 +1219,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/baylan-skoll-lightspeed/",
+      "summary": "4 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SHINHATI",
@@ -1258,8 +1258,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/separatist-lightspeed/",
+      "summary": "12 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GRIEVOUS",
@@ -1349,12 +1349,12 @@
     },
     {
       "id": "red_wlsb_k2so",
-      "name": "Red Wlsb K2So",
+      "name": "Red Wlsb K2so",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/red-wlsb-k2so/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "K2SO",
@@ -1371,8 +1371,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/force-survivors-lightspeed/",
+      "summary": "3 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CEREJUNDA",
@@ -1399,12 +1399,12 @@
     },
     {
       "id": "mothers_of_peridea_lightspeed",
-      "name": "Mothers Of Peridea Lightspeed",
+      "name": "Mothers of Peridea Lightspeed",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/mothers-of-peridea-lightspeed/",
+      "summary": "3 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GREATMOTHERS",
@@ -1435,8 +1435,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/ezra-bridger-exile-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "EZRAEXILE",
@@ -1453,8 +1453,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/luthen-rael-lightspeed/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "LUTHENRAEL",
@@ -1468,11 +1468,11 @@
     {
       "id": "resistance_vanguard_lightspeed",
       "name": "Resistance Vanguard Lightspeed",
-      "priceUsd": 9.99,
-      "status": "PERMANENT",
+      "priceUsd": null,
+      "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/resistance-vanguard-lightspeed/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ZORIIBLISS_V2",
@@ -1513,12 +1513,12 @@
     },
     {
       "id": "501st_legion_lightspeed",
-      "name": "501St Legion Lightspeed",
+      "name": "501st Legion Lightspeed",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/501st-legion-lightspeed/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CT7567",
@@ -1559,12 +1559,12 @@
     },
     {
       "id": "commander_ahsoka_lightspeed_ii",
-      "name": "Commander Ahsoka Lightspeed Ii",
+      "name": "Commander Ahsoka Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/commander-ahsoka-lightspeed-ii/",
+      "summary": "1 unit up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "COMMANDERAHSOKA",
@@ -1577,12 +1577,12 @@
     },
     {
       "id": "bo_katan_mandalor_lightspeed_ii",
-      "name": "Bo Katan Mandalor Lightspeed Ii",
+      "name": "Bo Katan Mandalor Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/bo-katan-mandalor-lightspeed-ii/",
+      "summary": "4 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "THEMANDALORIANBESKARARMOR",
@@ -1620,8 +1620,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jar-jar-binks-lightspeed/",
+      "summary": "4 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BOSSNASS",
@@ -1655,12 +1655,12 @@
     },
     {
       "id": "mandalorian_outcasts_lightspeed_ii",
-      "name": "Mandalorian Outcasts Lightspeed Ii",
+      "name": "Mandalorian Outcasts Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/mandalorian-outcasts-lightspeed-ii/",
+      "summary": "4 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GARSAXON",
@@ -1694,12 +1694,12 @@
     },
     {
       "id": "rogue_one_lightspeed_bundle_iv",
-      "name": "Rogue One Lightspeed Bundle Iv",
+      "name": "Rogue One Lightspeed Bundle IV",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/rogue-one-lightspeed-bundle-iv/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ADMIRALRADDUS",
@@ -1740,12 +1740,12 @@
     },
     {
       "id": "rogue_one_lightspeed_bundle_iii",
-      "name": "Rogue One Lightspeed Bundle Iii",
+      "name": "Rogue One Lightspeed Bundle III",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/rogue-one-lightspeed-bundle-iii/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "JYNERSO",
@@ -1786,12 +1786,12 @@
     },
     {
       "id": "versios_command_lightspeed_ii",
-      "name": "Versios Command Lightspeed Ii",
+      "name": "Versios Command Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/versios-command-lightspeed-ii/",
+      "summary": "6 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "IDENVERSIOEMPIRE",
@@ -1839,12 +1839,12 @@
     },
     {
       "id": "jawa_lightspeed_bundle_ii",
-      "name": "Jawa Lightspeed Bundle Ii",
+      "name": "Jawa Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jawa-lightspeed-bundle-ii/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CHIEFNEBIT",
@@ -1885,12 +1885,12 @@
     },
     {
       "id": "doctor_aphra_lightspeed_bundle_ii",
-      "name": "Doctor Aphra Lightspeed Bundle Ii",
+      "name": "Doctor Aphra Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/doctor-aphra-lightspeed-bundle-ii/",
+      "summary": "4 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HONDO",
@@ -1924,12 +1924,12 @@
     },
     {
       "id": "general_skywalker_lightspeed_bundle_ii",
-      "name": "General Skywalker Lightspeed Bundle Ii",
+      "name": "General Skywalker Lightspeed",
       "priceUsd": 49.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/general-skywalker-lightspeed-bundle-ii/",
+      "discountTag": "New/Path",
+      "summary": "18 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GENERALKENOBI",
@@ -2065,8 +2065,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/vaders-command-lightspeed/",
+      "summary": "6 units up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "VADER",
@@ -2118,8 +2118,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/queens-men-lightspeed/",
+      "summary": "2 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "PADAWANOBIWAN",
@@ -2139,12 +2139,12 @@
     },
     {
       "id": "jedi_knight_revan_lightspeed_bundle_ii",
-      "name": "Jedi Knight Revan Lightspeed Bundle Ii",
+      "name": "Jedi Knight Revan Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-knight-revan-lightspeed-bundle-ii/",
+      "summary": "5 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BASTILASHAN",
@@ -2185,12 +2185,12 @@
     },
     {
       "id": "all_hans_on_deck_lightspeed_ii",
-      "name": "All Hans On Deck Lightspeed Ii",
+      "name": "All Hans On Deck Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/all-hans-on-deck-lightspeed-ii/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HANSOLO",
@@ -2231,12 +2231,12 @@
     },
     {
       "id": "maul_lightspeed_bundle_ii",
-      "name": "Maul Lightspeed Bundle Ii",
+      "name": "Maul Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/maul-lightspeed-bundle-ii/",
+      "summary": "1 unit up to Relic 8",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MAULS7",
@@ -2249,12 +2249,12 @@
     },
     {
       "id": "din_djarin_lightspeed_bundle_ii",
-      "name": "Din Djarin Lightspeed Bundle Ii",
+      "name": "Din Djarin Lightspeed Bundle",
       "priceUsd": 19.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/din-djarin-lightspeed-bundle-ii/",
+      "discountTag": "New Player",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "THEMANDALORIAN",
@@ -2295,12 +2295,12 @@
     },
     {
       "id": "padme_amidala_lightspeed_bundle_ii",
-      "name": "Padme Amidala Lightspeed Bundle Ii",
+      "name": "Padm\u00e9 Amidala Lightspeed Bundle",
       "priceUsd": 24.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/padme-amidala-lightspeed-bundle-ii/",
+      "discountTag": "New/Path",
+      "summary": "8 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "NUTEGUNRAY",
@@ -2362,12 +2362,12 @@
     },
     {
       "id": "imperial_security_bureau_lsb",
-      "name": "Imperial Security Bureau Lsb",
+      "name": "Imperial Security Bureau LSB",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/imperial-security-bureau-lsb/",
+      "summary": "4 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DIRECTORKRENNIC",
@@ -2401,12 +2401,12 @@
     },
     {
       "id": "starkiller_lightspeed_bundle_ii",
-      "name": "Starkiller Lightspeed Bundle Ii",
+      "name": "Starkiller Lightspeed Bundle",
       "priceUsd": 49.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/starkiller-lightspeed-bundle-ii/",
+      "discountTag": "New Player",
+      "summary": "4 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DASHRENDAR",
@@ -2440,100 +2440,12 @@
     },
     {
       "id": "lord_of_the_sith_lightspeed_ii_50off",
-      "name": "Lord Of The Sith Lightspeed Ii 50Off",
+      "name": "Lord of the Sith LSB II",
       "priceUsd": 24.99,
       "status": "ACTIVE",
       "discountTag": "50% OFF",
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/lord-of-the-sith-lightspeed-ii-50off/",
-      "units": [
-        {
-          "baseId": "CT5555",
-          "name": "CT-5555 \"Fives\"",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "CT210408",
-          "name": "CT-21-0408 \"Echo\"",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "ARCTROOPER501ST",
-          "name": "ARC Trooper",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "CT7567",
-          "name": "CT-7567 \"Rex\"",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "TUSKENRAIDER",
-          "name": "Tusken Raider",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "EMBO",
-          "name": "Embo",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "COUNTDOOKU",
-          "name": "Count Dooku",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "ZAMWESELL",
-          "name": "Zam Wesell",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "GRANDMOFFTARKIN",
-          "name": "Grand Moff Tarkin",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "NUTEGUNRAY",
-          "name": "Nute Gunray",
-          "isShip": false,
-          "targetRelic": 8,
-          "targetStars": null
-        },
-        {
-          "baseId": "YWINGCLONEWARS",
-          "name": "BTL-B Y-wing Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        }
-      ]
-    },
-    {
-      "id": "lord_of_the_sith_lightspeed_ii",
-      "name": "Lord Of The Sith Lightspeed Ii",
-      "priceUsd": 24.99,
-      "status": "ACTIVE",
-      "discountTag": "50% OFF",
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/lord-of-the-sith-lightspeed-ii/",
+      "summary": "11 units up to Relic 8",
+      "url": "https://swgoh.gg/packs/lord_of_the_sith_lsb_ii/",
       "units": [
         {
           "baseId": "CT5555",
@@ -2616,12 +2528,12 @@
     },
     {
       "id": "tusken_lightspeed_bundle_ii",
-      "name": "Tusken Lightspeed Bundle Ii",
+      "name": "Tusken Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/tusken-lightspeed-bundle-ii/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "TUSKENCHIEFTAIN",
@@ -2666,8 +2578,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/red-wlsb-darthvader/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "VADER",
@@ -2684,8 +2596,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/red-wlsb-darthsidious/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARTHSIDIOUS",
@@ -2702,8 +2614,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/red-wlsb-mando/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "THEMANDALORIAN",
@@ -2720,8 +2632,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/red-wlsb-maul/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MAUL",
@@ -2738,8 +2650,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/red-wlsb-oldben/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "OLDBENKENOBI",
@@ -2756,8 +2668,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/ewok-scout-lightspeed/",
+      "summary": "1 unit up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "EWOKSCOUT",
@@ -2774,8 +2686,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/ugnaught-lightspeed/",
+      "summary": "1 unit up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "UGNAUGHT",
@@ -2788,12 +2700,12 @@
     },
     {
       "id": "cup_lightspeed_bundle_ii",
-      "name": "Cup Lightspeed Bundle Ii",
+      "name": "Cup Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/cup-lightspeed-bundle-ii/",
+      "summary": "1 unit up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CORUSCANTUNDERWORLDPOLICE",
@@ -2806,12 +2718,12 @@
     },
     {
       "id": "jedi_knight_cal_kestis_lsb",
-      "name": "Jedi Knight Cal Kestis Lsb",
+      "name": "Jedi Knight Cal Kestis LSB",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-knight-cal-kestis-lsb/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CALKESTIS",
@@ -2852,12 +2764,12 @@
     },
     {
       "id": "sith_eternal_emperor_lightspeed_iii",
-      "name": "Sith Eternal Emperor Lightspeed Iii",
+      "name": "Sith Eternal Emperor Lightspeed III",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/sith-eternal-emperor-lightspeed-iii/",
+      "summary": "12 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ROYALGUARD",
@@ -2951,8 +2863,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/queen-amidala-lightspeed/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "QUEENAMIDALA",
@@ -2965,12 +2877,12 @@
     },
     {
       "id": "bad_batch_lightspeed_bundle_ii",
-      "name": "Bad Batch Lightspeed Bundle Ii",
+      "name": "Bad Batch Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/bad-batch-lightspeed-bundle-ii/",
+      "summary": "6 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BADBATCHECHO",
@@ -3018,12 +2930,12 @@
     },
     {
       "id": "lukes_allies_lightspeed_bundle_ii",
-      "name": "Lukes Allies Lightspeed Bundle Ii",
+      "name": "Lukes Allies Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/lukes-allies-lightspeed-bundle-ii/",
+      "summary": "9 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HERMITYODA",
@@ -3092,12 +3004,12 @@
     },
     {
       "id": "leviathan_lightspeed_ii",
-      "name": "Leviathan Lightspeed Ii",
+      "name": "Leviathan Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/leviathan-lightspeed-ii/",
+      "summary": "13 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SITHTROOPER",
@@ -3198,8 +3110,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/leviathan-lightspeed-i/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARTHREVAN",
@@ -3244,8 +3156,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/darth-bane-lightspeed/",
+      "summary": "1 unit up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARTHBANE",
@@ -3262,8 +3174,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/dark-moff-gideon-lightspeed/",
+      "summary": "1 unit up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MOFFGIDEONS3",
@@ -3276,12 +3188,12 @@
     },
     {
       "id": "darth_revan_lightspeed_bundle_ii",
-      "name": "Darth Revan Lightspeed Bundle Ii",
+      "name": "Darth Revan Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/darth-revan-lightspeed-bundle-ii/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CANDEROUSORDO",
@@ -3326,8 +3238,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/taron-malicos-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "TARONMALICOS",
@@ -3344,8 +3256,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/admiral-trench-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "TRENCH",
@@ -3362,8 +3274,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/bo-katan-mandalor-lightspeed/",
+      "summary": "4 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "THEMANDALORIANBESKARARMOR",
@@ -3397,12 +3309,12 @@
     },
     {
       "id": "master_kenobi_lightspeed_ii",
-      "name": "Master Kenobi Lightspeed Ii",
+      "name": "Master Kenobi Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/master-kenobi-lightspeed-ii/",
+      "summary": "6 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GENERALKENOBI",
@@ -3454,8 +3366,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/master-kenobi-lightspeed-i/",
+      "summary": "8 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MACEWINDU",
@@ -3521,8 +3433,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/fury-class-interceptor-lightspeed/",
+      "summary": "2 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARTHMALGUS",
@@ -3546,8 +3458,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/scythe-lightspeed/",
+      "summary": "3 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GRANDINQUISITOR",
@@ -3578,8 +3490,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/cw-chewie-lightspeed/",
+      "summary": "1 unit up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CLONEWARSCHEWBACCA",
@@ -3592,12 +3504,12 @@
     },
     {
       "id": "profundity_lightspeed_ii",
-      "name": "Profundity Lightspeed Ii",
+      "name": "Profundity Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/profundity-lightspeed-ii/",
+      "summary": "18 units up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DASHRENDAR",
@@ -3733,8 +3645,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/profundity-lightspeed-i/",
+      "summary": "7 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ADMIRALRADDUS",
@@ -3789,12 +3701,12 @@
     },
     {
       "id": "10th_anniv_char_welcome_lightspeed",
-      "name": "10Th Anniv Char Welcome Lightspeed",
+      "name": "10th Anniv Char Welcome Lightspeed",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/10th-anniv-char-welcome-lightspeed/",
+      "summary": "65 units",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "AAYLASECURA",
@@ -4259,8 +4171,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/leias-rebel-renegade-lightspeed/",
+      "summary": "6 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CAPTAINREX",
@@ -4308,12 +4220,12 @@
     },
     {
       "id": "r2d2_lightspeed_bundle_ii",
-      "name": "R2D2 Lightspeed Bundle Ii",
+      "name": "R2d2 Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/r2d2-lightspeed-bundle-ii/",
+      "summary": "6 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MOFFGIDEONS1",
@@ -4361,12 +4273,12 @@
     },
     {
       "id": "shadows_of_the_empire_lightspeed_ii",
-      "name": "Shadows Of The Empire Lightspeed Ii",
+      "name": "Shadows of the Empire Lightspeed",
       "priceUsd": 9.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/shadows-of-the-empire-lightspeed-ii/",
+      "discountTag": "New Player",
+      "summary": "18 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "OLDBENKENOBI",
@@ -4498,12 +4410,12 @@
     },
     {
       "id": "c_3po_lightspeed_bundle_ii",
-      "name": "C 3Po Lightspeed Bundle Ii",
+      "name": "C-3PO Lightspeed Bundle",
       "priceUsd": 14.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/c-3po-lightspeed-bundle-ii/",
+      "discountTag": "New/Path",
+      "summary": "7 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "PAPLOO",
@@ -4562,8 +4474,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/ben-solo-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BENSOLO",
@@ -4580,8 +4492,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/darth-malgus-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARTHMALGUS",
@@ -4598,8 +4510,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/darth-vader-lightspeed/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "VADER",
@@ -4616,8 +4528,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-knight-anakin-lightspeed/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ANAKINKNIGHT",
@@ -4630,12 +4542,12 @@
     },
     {
       "id": "lord_of_the_sith_lightspeed",
-      "name": "Lord Of The Sith Lightspeed",
+      "name": "Lord of the Sith Lightspeed",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/lord-of-the-sith-lightspeed/",
+      "summary": "11 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CT5555",
@@ -4722,8 +4634,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/razor-crest-lightspeed/",
+      "summary": "2 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "THEMANDALORIANBESKARARMOR",
@@ -4747,8 +4659,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/separatist-commander-lightspeed/",
+      "summary": "2 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GRIEVOUS",
@@ -4772,8 +4684,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/maul-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MAULS7",
@@ -4790,8 +4702,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-vanguard-lightspeed/",
+      "summary": "4 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MACEWINDU",
@@ -4829,8 +4741,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/versios-command-lightspeed/",
+      "summary": "6 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "IDENVERSIOEMPIRE",
@@ -4882,8 +4794,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/mandalorian-outcasts-lightspeed/",
+      "summary": "4 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GARSAXON",
@@ -4917,12 +4829,12 @@
     },
     {
       "id": "supreme_leader_lightspeed_ii",
-      "name": "Supreme Leader Lightspeed Ii",
+      "name": "Supreme Leader Lightspeed Bundle",
       "priceUsd": 9.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/supreme-leader-lightspeed-ii/",
+      "discountTag": "New Player",
+      "summary": "11 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "KYLORENUNMASKED",
@@ -5006,11 +4918,11 @@
     {
       "id": "resistance_rising_lightspeed",
       "name": "Resistance Rising Lightspeed",
-      "priceUsd": 9.99,
-      "status": "PERMANENT",
+      "priceUsd": null,
+      "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/resistance-rising-lightspeed/",
+      "summary": "11 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "RESISTANCETROOPER",
@@ -5093,12 +5005,12 @@
     },
     {
       "id": "raddus_lightspeed_ii",
-      "name": "Raddus Lightspeed Ii",
+      "name": "Raddus Lightspeed Bundle",
       "priceUsd": 19.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/raddus-lightspeed-ii/",
+      "discountTag": "New Player",
+      "summary": "17 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "REY",
@@ -5223,12 +5135,12 @@
     },
     {
       "id": "finalizer_lightspeed_ii",
-      "name": "Finalizer Lightspeed Ii",
+      "name": "Finalizer Lightspeed Bundle",
       "priceUsd": 19.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/finalizer-lightspeed-ii/",
+      "discountTag": "New Player",
+      "summary": "16 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "FIRSTORDERTIEPILOT",
@@ -5350,8 +5262,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/cup-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 9",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CORUSCANTUNDERWORLDPOLICE",
@@ -5368,8 +5280,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/tiein-interceptor-lightspeed-bundle/",
+      "summary": "2 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SECONDSISTER",
@@ -5389,12 +5301,12 @@
     },
     {
       "id": "rogue_one_lightspeed_bundle_ii",
-      "name": "Rogue One Lightspeed Bundle Ii",
+      "name": "Rogue One Lightspeed Bundle II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/rogue-one-lightspeed-bundle-ii/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ADMIRALRADDUS",
@@ -5439,8 +5351,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/rogue-one-lightspeed-bundle-i/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "JYNERSO",
@@ -5485,8 +5397,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/bad-batch-lightspeed-bundle/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BADBATCHECHO",
@@ -5531,8 +5443,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/savageopress-welcome-lightspeed-bundle/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SAVAGEOPRESS",
@@ -5549,8 +5461,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/grand-inquisitor-lightspeed/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "SECONDSISTER",
@@ -5591,12 +5503,12 @@
     },
     {
       "id": "boba_fett_scion_of_jango_lightspeed",
-      "name": "Boba Fett Scion Of Jango Lightspeed",
+      "name": "Boba Fett Scion of Jango Lightspeed",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/boba-fett-scion-of-jango-lightspeed/",
+      "summary": "1 unit up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BOBAFETTSCION",
@@ -5613,8 +5525,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/sith-triumvirate-lightspeed-bundle/",
+      "summary": "3 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DARTHTRAYA",
@@ -5645,8 +5557,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-knight-revan-lightspeed-bundle/",
+      "summary": "5 units up to Relic 3",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "BASTILASHAN",
@@ -5691,8 +5603,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/darth-revan-lightspeed-bundle/",
+      "summary": "5 units up to Relic 3",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CANDEROUSORDO",
@@ -5733,12 +5645,12 @@
     },
     {
       "id": "sith_etneral_emperor_lightspeed_ii",
-      "name": "Sith Etneral Emperor Lightspeed Ii",
+      "name": "Sith Etneral Emperor Lightspeed II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/sith-etneral-emperor-lightspeed-ii/",
+      "summary": "5 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "VADER",
@@ -5783,8 +5695,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/sith-etneral-emperor-lightspeed-i/",
+      "summary": "7 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "ROYALGUARD",
@@ -5843,8 +5755,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/wat-tambor-lightspeed-bundle/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "WATTAMBOR",
@@ -5861,8 +5773,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/galatic-ahsoka-rush-v/",
+      "summary": "1 unit up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HUYANG",
@@ -5875,12 +5787,12 @@
     },
     {
       "id": "galatic_ahsoka_rush_iv",
-      "name": "Galatic Ahsoka Rush Iv",
+      "name": "Galatic Ahsoka Rush IV",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/galatic-ahsoka-rush-iv/",
+      "summary": "1 unit up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "PADAWANSABINE",
@@ -5893,12 +5805,12 @@
     },
     {
       "id": "galatic_ahsoka_rush_iii",
-      "name": "Galatic Ahsoka Rush Iii",
+      "name": "Galatic Ahsoka Rush III",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/galatic-ahsoka-rush-iii/",
+      "summary": "1 unit up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DEATHTROOPERPERIDEA",
@@ -5915,8 +5827,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/commander-ahsoka-lightspeed/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "COMMANDERAHSOKA",
@@ -5933,8 +5845,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/the-princesses-lightspeed-bundle/",
+      "summary": "2 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "PRINCESSKNEESAA",
@@ -5958,8 +5870,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jawa-lightspeed-bundle/",
+      "summary": "5 units up to Relic 3",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CHIEFNEBIT",
@@ -6004,8 +5916,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/tusken-lightspeed-bundle/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "TUSKENCHIEFTAIN",
@@ -6050,8 +5962,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/smugglers-lightspeed-bundle/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DASHRENDAR",
@@ -6096,8 +6008,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jabbas-entourage-lightspeed-bundle/",
+      "summary": "7 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "KRRSANTAN",
@@ -6156,8 +6068,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/doctor-aphra-lightspeed-bundle/",
+      "summary": "4 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HONDO",
@@ -6191,12 +6103,12 @@
     },
     {
       "id": "galatic_ahsoka_rush_ii",
-      "name": "Galatic Ahsoka Rush Ii",
+      "name": "Galatic Ahsoka Rush II",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/galatic-ahsoka-rush-ii/",
+      "summary": "1 unit up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "CAPTAINENOCH",
@@ -6213,8 +6125,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/galatic-ahsoka-rush-i/",
+      "summary": "1 unit up to Relic 1",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "NIGHTTROOPER",
@@ -6231,8 +6143,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/darth-maul-lightspeed/",
+      "summary": "1 unit",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MAUL",
@@ -6245,12 +6157,12 @@
     },
     {
       "id": "r2d2_lightspeed_bundle",
-      "name": "R2D2 Lightspeed Bundle",
+      "name": "R2d2 Lightspeed Bundle",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/r2d2-lightspeed-bundle/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "MOFFGIDEONS1",
@@ -6295,8 +6207,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/lukes-allies-lightspeed-bundle/",
+      "summary": "9 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HERMITYODA",
@@ -6369,8 +6281,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/all-hans-on-deck-lightspeed/",
+      "summary": "5 units up to Relic 6",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HANSOLO",
@@ -6414,9 +6326,9 @@
       "name": "Chewbacca Lightspeed",
       "priceUsd": 24.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/chewbacca-lightspeed/",
+      "discountTag": "New/Path",
+      "summary": "7 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "AURRA_SING",
@@ -6471,12 +6383,12 @@
     },
     {
       "id": "battle_of_hoth_lightspeed",
-      "name": "Battle Of Hoth Lightspeed",
+      "name": "Battle of Hoth Lightspeed",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/battle-of-hoth-lightspeed/",
+      "summary": "4 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HOTHHAN",
@@ -6514,8 +6426,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/ki-adi-mundi-lightspeed/",
+      "summary": "1 unit up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "KIADIMUNDI",
@@ -6532,8 +6444,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-allies-lightspeed-bundle/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "QUIGONJINN",
@@ -6573,270 +6485,13 @@
       ]
     },
     {
-      "id": "general_skywalker_lightspeed_bundle",
-      "name": "General Skywalker Lightspeed Bundle",
-      "priceUsd": 49.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/general-skywalker-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "GENERALKENOBI",
-          "name": "General Kenobi",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "ANAKINKNIGHT",
-          "name": "Jedi Knight Anakin",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "AHSOKATANO",
-          "name": "Ahsoka Tano (Snips)",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "CT5555",
-          "name": "CT-5555 \"Fives\"",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "CLONESERGEANTPHASEI",
-          "name": "Clone Sergeant - Phase I",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "PLOKOON",
-          "name": "Plo Koon",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "SHAAKTI",
-          "name": "Shaak Ti",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "ASAJVENTRESS",
-          "name": "Asajj Ventress",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "B2SUPERBATTLEDROID",
-          "name": "B2 Super Battle Droid",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "B1BATTLEDROIDV2",
-          "name": "B1 Battle Droid",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "MAGNAGUARD",
-          "name": "IG-100 MagnaGuard",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "DROIDEKA",
-          "name": "Droideka",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "CAPITALNEGOTIATOR",
-          "name": "Negotiator",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "JEDISTARFIGHTERANAKIN",
-          "name": "Anakin's Eta-2 Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "JEDISTARFIGHTERAHSOKATANO",
-          "name": "Ahsoka Tano's Jedi Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "UMBARANSTARFIGHTER",
-          "name": "Umbaran Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "ARC170CLONESERGEANT",
-          "name": "Clone Sergeant's ARC-170",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "BLADEOFDORIN",
-          "name": "Plo Koon's Jedi Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        }
-      ]
-    },
-    {
-      "id": "padme_amidala_lightspeed_bundle",
-      "name": "Padme Amidala Lightspeed Bundle",
-      "priceUsd": 24.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/padme-amidala-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "NUTEGUNRAY",
-          "name": "Nute Gunray",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "COUNTDOOKU",
-          "name": "Count Dooku",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "ASAJVENTRESS",
-          "name": "Asajj Ventress",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "B2SUPERBATTLEDROID",
-          "name": "B2 Super Battle Droid",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "B1BATTLEDROIDV2",
-          "name": "B1 Battle Droid",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "JANGOFETT",
-          "name": "Jango Fett",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "MAGNAGUARD",
-          "name": "IG-100 MagnaGuard",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "DROIDEKA",
-          "name": "Droideka",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        }
-      ]
-    },
-    {
-      "id": "c3po_lightspeed_bundle",
-      "name": "C3Po Lightspeed Bundle",
-      "priceUsd": 14.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/c3po-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "PAPLOO",
-          "name": "Paploo",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "LOGRAY",
-          "name": "Logray",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "EWOKELDER",
-          "name": "Ewok Elder",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "CHIEFCHIRPA",
-          "name": "Chief Chirpa",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "WICKET",
-          "name": "Wicket",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "TEEBO",
-          "name": "Teebo",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        }
-      ]
-    },
-    {
       "id": "nightsister_lightspeed_bundle",
       "name": "Nightsister Lightspeed Bundle",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/nightsister-lightspeed-bundle/",
+      "summary": "8 units up to Relic 3",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "DAKA",
@@ -6901,9 +6556,9 @@
       "name": "Geonosian Lightspeed Bundle",
       "priceUsd": 14.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/geonosian-lightspeed-bundle/",
+      "discountTag": "New/Path",
+      "summary": "5 units up to Relic 3",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "GEONOSIANSOLDIER",
@@ -6948,8 +6603,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/mandalorian-beskar-lightspeed-bundle/",
+      "summary": "5 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "THEMANDALORIAN",
@@ -6989,523 +6644,13 @@
       ]
     },
     {
-      "id": "finalizer_lightspeed_bundle",
-      "name": "Finalizer Lightspeed Bundle",
-      "priceUsd": 19.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/finalizer-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "VADER",
-          "name": "Darth Vader",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "BOBAFETT",
-          "name": "Boba Fett",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "KYLORENUNMASKED",
-          "name": "Kylo Ren (Unmasked)",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "KYLOREN",
-          "name": "Kylo Ren",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "PHASMA",
-          "name": "Captain Phasma",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDERTROOPER",
-          "name": "First Order Stormtrooper",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDERTIEPILOT",
-          "name": "First Order TIE Pilot",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "CADBANE",
-          "name": "Cad Bane",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "BOSSK",
-          "name": "Bossk",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "TIEFIGHTERFIRSTORDER",
-          "name": "First Order TIE Fighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "HOUNDSTOOTH",
-          "name": "Hound's Tooth",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "COMMANDSHUTTLE",
-          "name": "Kylo Ren's Command Shuttle",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "SLAVE1",
-          "name": "Slave I",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "TIESILENCER",
-          "name": "TIE Silencer",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "TIEADVANCED",
-          "name": "TIE Advanced x1",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "XANADUBLOOD",
-          "name": "Xanadu Blood",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        }
-      ]
-    },
-    {
-      "id": "supreme_leader_kylo_ren_lightspeed_bundle",
-      "name": "Supreme Leader Kylo Ren Lightspeed Bundle",
-      "priceUsd": 9.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/supreme-leader-kylo-ren-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "KYLORENUNMASKED",
-          "name": "Kylo Ren (Unmasked)",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "KYLOREN",
-          "name": "Kylo Ren",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FOSITHTROOPER",
-          "name": "Sith Trooper",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "PHASMA",
-          "name": "Captain Phasma",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "GENERALHUX",
-          "name": "General Hux",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDERSPECIALFORCESPILOT",
-          "name": "First Order SF TIE Pilot",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDERTROOPER",
-          "name": "First Order Stormtrooper",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDEROFFICERMALE",
-          "name": "First Order Officer",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDERTIEPILOT",
-          "name": "First Order TIE Pilot",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FIRSTORDEREXECUTIONER",
-          "name": "First Order Executioner",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "SMUGGLERHAN",
-          "name": "Veteran Smuggler Han Solo",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        }
-      ]
-    },
-    {
-      "id": "shadows_of_the_empire_lightspeed_bundle",
-      "name": "Shadows Of The Empire Lightspeed Bundle",
-      "priceUsd": 9.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/shadows-of-the-empire-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "OLDBENKENOBI",
-          "name": "Obi-Wan Kenobi (Old Ben)",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "LUKESKYWALKER",
-          "name": "Luke Skywalker (Farmboy)",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "ADMINISTRATORLANDO",
-          "name": "Lando Calrissian",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "PRINCESSLEIA",
-          "name": "Princess Leia",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "ADMIRALACKBAR",
-          "name": "Admiral Ackbar",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "BIGGSDARKLIGHTER",
-          "name": "Biggs Darklighter",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "WEDGEANTILLES",
-          "name": "Wedge Antilles",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "EZRABRIDGERS3",
-          "name": "Ezra Bridger",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "KANANJARRUSS3",
-          "name": "Kanan Jarrus",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "HERASYNDULLAS3",
-          "name": "Hera Syndulla",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "ZEBS3",
-          "name": "Garazeb \"Zeb\" Orrelios",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "CHOPPERS3",
-          "name": "Chopper",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "SABINEWRENS3",
-          "name": "Sabine Wren",
-          "isShip": false,
-          "targetRelic": 3,
-          "targetStars": null
-        },
-        {
-          "baseId": "XWINGRED2",
-          "name": "Wedge Antilles's X-wing",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "XWINGRED3",
-          "name": "Biggs Darklighter's X-wing",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "GHOST",
-          "name": "Ghost",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "PHANTOM2",
-          "name": "Phantom II",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        }
-      ]
-    },
-    {
-      "id": "starkiller_lightspeed_bundle",
-      "name": "Starkiller Lightspeed Bundle",
-      "priceUsd": 49.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/starkiller-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "DASHRENDAR",
-          "name": "Dash Rendar",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "KYLEKATARN",
-          "name": "Kyle Katarn",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "MARAJADE",
-          "name": "Mara Jade, The Emperor's Hand",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "DARTHTALON",
-          "name": "Darth Talon",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        }
-      ]
-    },
-    {
-      "id": "raddus_lightspeed_bundle",
-      "name": "Raddus Lightspeed Bundle",
-      "priceUsd": 19.99,
-      "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/raddus-lightspeed-bundle/",
-      "units": [
-        {
-          "baseId": "REY",
-          "name": "Rey (Scavenger)",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "FINN",
-          "name": "Finn",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "POE",
-          "name": "Poe Dameron",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "RESISTANCEPILOT",
-          "name": "Resistance Pilot",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "BOSSK",
-          "name": "Bossk",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "CARTHONASI",
-          "name": "Carth Onasi",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "T3_M4",
-          "name": "T3-M4",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "AHSOKATANO",
-          "name": "Ahsoka Tano (Snips)",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "YOUNGLANDO",
-          "name": "Young Lando Calrissian",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "L3_37",
-          "name": "L3-37",
-          "isShip": false,
-          "targetRelic": 5,
-          "targetStars": null
-        },
-        {
-          "baseId": "MILLENNIUMFALCONEP7",
-          "name": "Rey's Millennium Falcon",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "XWINGRESISTANCE",
-          "name": "Resistance X-wing",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "XWINGBLACKONE",
-          "name": "Poe Dameron's X-wing",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "HOUNDSTOOTH",
-          "name": "Hound's Tooth",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "EBONHAWK",
-          "name": "Ebon Hawk",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "JEDISTARFIGHTERAHSOKATANO",
-          "name": "Ahsoka Tano's Jedi Starfighter",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        },
-        {
-          "baseId": "MILLENNIUMFALCONPRISTINE",
-          "name": "Lando's Millennium Falcon",
-          "isShip": true,
-          "targetRelic": null,
-          "targetStars": 7
-        }
-      ]
-    },
-    {
       "id": "jedi_training_rey_lightspeed_bundle",
-      "name": "Jedi Training Rey Lightspeed Bundle",
+      "name": "Rey (Jedi Training) Lightspeed",
       "priceUsd": 9.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/jedi-training-rey-lightspeed-bundle/",
+      "discountTag": "New Player",
+      "summary": "4 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "REY",
@@ -7542,9 +6687,9 @@
       "name": "Resistance Lightspeed Bundle",
       "priceUsd": 9.99,
       "status": "PERMANENT",
-      "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/resistance-lightspeed-bundle/",
+      "discountTag": "New Player",
+      "summary": "7 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "RESISTANCETROOPER",
@@ -7603,8 +6748,8 @@
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
-      "summary": "MERGE UNITS Units included in the Lightspeed Bundle are upgraded according to a predetermined set of upgrade criteria (listed below). The Lightspeed Bundle does not directly grant ",
-      "url": "https://swgoh.gg/packs/bb-8-lightspeed-bundle/",
+      "summary": "10 units up to Relic 5",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "KYLORENUNMASKED",
@@ -7680,12 +6825,12 @@
     },
     {
       "id": "hyperdrive-bundle",
-      "name": "Hyperdrive-Bundle",
+      "name": "Hyperdrive-bundle",
       "priceUsd": null,
       "status": "CATALOG",
       "discountTag": null,
       "summary": "93 units",
-      "url": "https://swgoh.gg/packs/hyperdrive-bundle/",
+      "url": "https://swgoh.gg/packs/",
       "units": [
         {
           "baseId": "HERASYNDULLAS3",
