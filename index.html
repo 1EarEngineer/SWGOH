@@ -148,7 +148,7 @@
 
     <div id="filterBar" class="filter-bar" style="display: none;">
       <input id="packFilterInput" type="text" placeholder="Filter bundles by name or unit (e.g. Bad Batch, Pirate, Vader, Kenobi)..." autocomplete="off" />
-    <select id="scopeSelect" aria-label="Bundle Filter">
+      <select id="scopeSelect" aria-label="Bundle Filter">
         <option value="active_only" selected>Limited-Time Active &amp; Upcoming ($)</option>
         <option value="priced">Include New-Player / Permanent ($)</option>
         <option value="all">All 144 Historical Bundles</option>
@@ -192,7 +192,7 @@
     const state = {
       season: localStorage.getItem(CACHE_KEYS.season) || "rogue_one",
       currency: localStorage.getItem(CACHE_KEYS.currency) || detectCurrency(),
-     layout: "auto", scope: "active_only", filterText: "",
+      layout: "auto", scope: "active_only", filterText: "",
       roster: null, activeBundles: [], guildRosters: null,
       unitCatalog: new Map(), unitTypes: new Map(), openCards: new Set()
     };
@@ -443,8 +443,8 @@
       document.getElementById("swgohProfileLink").href = `https://swgoh.gg/p/${state.roster.allyCode}/`;
 
       let scoped = state.activeBundles;
-      if (state.scope === "priced") scoped = scoped.filter((b) => typeof b.priceUsd === "number" && b.priceUsd > 0);
-      else if (state.scope === "active_only") scoped = scoped.filter((b) => b.status === "ACTIVE" || b.status === "UPCOMING");
+      if (state.scope === "active_only") scoped = scoped.filter((b) => b.status === "ACTIVE" || b.status === "UPCOMING");
+      else if (state.scope === "priced") scoped = scoped.filter((b) => typeof b.priceUsd === "number" && b.priceUsd > 0);
 
       const q = state.filterText.trim().toLowerCase();
       if (q) scoped = scoped.filter((b) => b.name.toLowerCase().includes(q) || b.summary.toLowerCase().includes(q) || b.units.some((u) => (u.name || "").toLowerCase().includes(q)));
@@ -488,7 +488,10 @@
     document.getElementById("currencySelect").value = state.currency;
     document.getElementById("currencySelect").addEventListener("change", (e) => { state.currency = e.target.value; localStorage.setItem(CACHE_KEYS.currency, state.currency); renderResults(); });
     document.getElementById("layoutSelect").addEventListener("change", (e) => { state.layout = e.target.value; document.querySelector(".container").style.maxWidth = state.layout === "mobile" ? "480px" : "1120px"; renderResults(); });
-    document.getElementById("scopeSelect").addEventListener("change", (e) => { state.scope = e.target.value; renderResults(); });
+
+    const scopeSelect = document.getElementById("scopeSelect");
+    scopeSelect.value = state.scope;
+    scopeSelect.addEventListener("change", (e) => { state.scope = e.target.value; renderResults(); });
     document.getElementById("packFilterInput").addEventListener("input", (e) => { state.filterText = e.target.value; renderResults(); });
 
     const savedAlly = localStorage.getItem(CACHE_KEYS.allyCode);
